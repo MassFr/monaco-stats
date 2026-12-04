@@ -14,8 +14,8 @@ $('#side').innerHTML = `<div class="photo"><div class="stripe"></div><div class=
    .map(([l, v]) => `<div><span>${l}</span><b>${esc(v)}</b></div>`).join('')}</div>
  <div class="rating" id="impact"></div>`;
 $('#official').href = p.url;
-$('#ext').innerHTML = extLinks(p.name);
-$('#sofa').innerHTML = WG.players[p.id] ? widgetFrame(WG.players[p.id]) : HOWTO_WIDGET;
+$('#ext').innerHTML = extLinks(p.name, 'player', p.sofa);
+$('#sofa').innerHTML = (WG.players[p.id] ? widgetFrame(WG.players[p.id]) : p.sofa ? sofaPlayerWidget(p) : HOWTO_WIDGET) + sofaButtons(p);
 
 $('#season').innerHTML = (seasons.length ? seasons : [SEASON]).map(s => `<option>${s}</option>`).join('');
 $('#season').onchange = e => { season = e.target.value; render(); };

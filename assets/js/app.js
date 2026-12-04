@@ -99,11 +99,13 @@ const groupName = g => ({ pro: LANG === 'fr' ? 'Pros' : 'First team', u19: 'U19'
 (function () { const th = LS.get('ms-theme') || document.documentElement.dataset.theme || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'); document.documentElement.dataset.theme = th; document.documentElement.lang = LANG; })();
 
 /* ---------- external links ---------- */
-function extLinks(name, kind = 'player') {
+const slugify = t => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+function extLinks(name, kind = 'player', sofa = null) {
   const q = encodeURIComponent(name);
   const L = kind === 'player' ? [
     ['FBref', `https://fbref.com/search/search.fcgi?search=${q}`],
-    ['Sofascore', `https://www.sofascore.com/fr/search?q=${q}`],
+    ['Sofascore', sofa ? `https://www.sofascore.com/fr/football/player/${slugify(name)}/${sofa}` : `https://www.sofascore.com/fr/search?q=${q}`],
+    ['FotMob', `https://www.fotmob.com/fr/search?q=${q}`],
     ['WhoScored', `https://fr.whoscored.com/search/?t=${q}`],
     ['Transfermarkt', `https://www.transfermarkt.fr/schnellsuche/ergebnis/schnellsuche?query=${q}`],
     ['FootyStats', `https://footystats.org/search?q=${q}`],
@@ -111,6 +113,7 @@ function extLinks(name, kind = 'player') {
     ['FBref', 'https://fbref.com/en/squads/fd6114db/Monaco-Stats'],
     ['xgstat', 'https://www.xgstat.com/teams/monaco'],
     ['Sofascore', 'https://www.sofascore.com/fr/football/team/as-monaco/1653'],
+    ['FotMob', 'https://www.fotmob.com/fr/teams/9829/overview/monaco'],
     ['WhoScored', 'https://fr.whoscored.com/teams/248/show/france-monaco'],
     ['ligue1.com', 'https://ligue1.com/fr/club-sheet/l1_championship_club_2026_9/statistics'],
     ['The Analyst', 'https://theanalyst.com/football/team/scm-146/monaco'],
@@ -282,6 +285,21 @@ function pcard(p, a, b) {
 const WG = D.widgets || { team: [], players: {}, matches: {} };
 function widgetFrame(w) { return w ? `<iframe src="${esc(w.src)}" loading="lazy" style="width:100%;height:${+w.h || 400}px;border:0;border-radius:10px;background:#fff" referrerpolicy="no-referrer-when-downgrade" title="Widget Sofascore"></iframe><p class="small" style="margin-top:6px">Widget officiel Sofascore.</p>` : ''; }
 function avgRating(p, comp = 'all') { const r = matchesOf(p).filter(x => x.rating != null && (comp === 'all' || x.m.comp === comp)); return r.length ? { v: r.reduce((a, x) => a + x.rating, 0) / r.length, n: r.length } : null; }
+/* Widget joueur officiel Sofascore, construit à partir de l'identifiant Sofascore du joueur */
+function sofaPlayerWidget(p) {
+  if (!p.sofa) return '';
+  const th = document.documentElement.dataset.theme === 'dark' ? 'dark' : 'light';
+  return widgetFrame({ src: `https://widgets.sofascore.com/fr/embed/player/${p.sofa}?widgetTheme=${th}`, h: 570 });
+}
+function sofaButtons(p) {
+  if (!p.sofa) return '';
+  const u = `https://www.sofascore.com/fr/football/player/${slugify(p.name)}/${p.sofa}`;
+  return `<div class="links" style="margin-top:8px"><a href="${u}" target="_blank" rel="noopener">Notes et vraie carte de chaleur sur Sofascore ↗</a><a href="https://www.fotmob.com/fr/search?q=${encodeURIComponent(p.name)}" target="_blank" rel="noopener">Carte de chaleur FotMob ↗</a><a href="https://fr.whoscored.com/search/?t=${encodeURIComponent(p.name)}" target="_blank" rel="noopener">Notes WhoScored ↗</a><a href="https://www.transfermarkt.fr/schnellsuche/ergebnis/schnellsuche?query=${encodeURIComponent(p.name)}" target="_blank" rel="noopener">Valeur Transfermarkt ↗</a></div>`;
+}
+function matchButtons(m) {
+  const q = encodeURIComponent(`${m.home} ${m.away}`);
+  return `<div class="links" style="margin-top:8px"><a href="https://www.sofascore.com/fr/search?q=${q}" target="_blank" rel="noopener">Notes, compos et cartes de chaleur sur Sofascore ↗</a><a href="https://www.fotmob.com/fr/teams/9829/fixtures/monaco" target="_blank" rel="noopener">Match sur FotMob ↗</a><a href="https://fr.whoscored.com/teams/248/fixtures/france-monaco" target="_blank" rel="noopener">WhoScored ↗</a></div>`;
+}
 const HOWTO_WIDGET = `<div class="empty"><b>Ajouter le widget Sofascore</b>Sur sofascore.com, ouvre la page (joueur, match ou équipe), clique sur « Intégrer » (&lt;/&gt;), copie le code, puis colle-le dans <code>data/widgets.txt</code> et relance <code>build_data.py</code>.</div>`;
 
 /* ---------- carte de chaleur ESTIMÉE (pas de suivi des ballons touchés) ----------

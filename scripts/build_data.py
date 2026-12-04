@@ -231,6 +231,11 @@ def main():
             if target == "equipe": widgets["team"].append(w)
             elif target.startswith("joueur:"): widgets["players"][target[7:]] = w
             elif target.startswith("match:"): widgets["matches"][target[6:]] = w
+    sf = os.path.join(DATA, "sofascore.json")
+    if os.path.exists(sf):
+        sofa = json.load(open(sf, encoding="utf-8"))
+        for pl in players:
+            if pl["id"] in sofa.get("players", {}): pl["sofa"] = sofa["players"][pl["id"]]
     print(f"notes : {rated}, widgets : {len(widgets['team'])} équipe, {len(widgets['players'])} joueurs, {len(widgets['matches'])} matchs")
     # xG par joueur (Ligue 1) depuis xgstat.com (connecteur MCP, fichier data/xgstat.json)
     xs = os.path.join(DATA, "xgstat.json")

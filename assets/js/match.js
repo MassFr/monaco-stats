@@ -81,7 +81,7 @@ $('#tl').innerHTML = m.events.length ? m.events.map(e => `<li class="${e.opponen
 })();
 const rated = Object.entries(m.participation).filter(([, v]) => v.rating != null).sort((a, b) => b[1].rating - a[1].rating);
 if (rated.length) $('#sum').insertAdjacentHTML('afterbegin', `<p style="background:var(--soft);border-radius:10px;padding:10px 12px"><span class="small">Homme du match (meilleure note)</span><br><a class="lnk" href="${playerLink(PL[rated[0][0]])}">${esc(PL[rated[0][0]].name)}</a> <span class="note ${noteClass(rated[0][1].rating)}">${nf(rated[0][1].rating, 1)}</span></p>`);
-$('#sofa').innerHTML = WG.matches[m.id] ? widgetFrame(WG.matches[m.id]) : HOWTO_WIDGET;
+$('#sofa').innerHTML = (WG.matches[m.id] ? widgetFrame(WG.matches[m.id]) : '<p class="small">Sofascore ne propose pas de widget de match intégrable ; ses notes et cartes de chaleur se consultent sur son site.</p>') + matchButtons(m);
 $('#links').innerHTML = (m.url ? `<a href="${m.url}" target="_blank" rel="noopener">Fiche asmonaco.com ↗</a>` : '') + `<a href="https://www.sofascore.com/fr/football/team/as-monaco/1653" target="_blank" rel="noopener">Sofascore ↗</a><a href="https://fbref.com/en/squads/fd6114db/Monaco-Stats" target="_blank" rel="noopener">FBref ↗</a><a href="https://fr.whoscored.com/teams/248/show/france-monaco" target="_blank" rel="noopener">WhoScored ↗</a>`;
 /* minutes */
 const parts = Object.entries(m.participation).map(([id, v]) => ({ p: PL[id], ...v })).sort((a, b) => (b.start - a.start) || a.in - b.in);
