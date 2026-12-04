@@ -236,6 +236,8 @@ def main():
         sofa = json.load(open(sf, encoding="utf-8"))
         for pl in players:
             if pl["id"] in sofa.get("players", {}): pl["sofa"] = sofa["players"][pl["id"]]
+    yf = os.path.join(DATA, "youth.json")
+    youth = json.load(open(yf, encoding="utf-8")) if os.path.exists(yf) else {}
     print(f"notes : {rated}, widgets : {len(widgets['team'])} équipe, {len(widgets['players'])} joueurs, {len(widgets['matches'])} matchs")
     # xG par joueur (Ligue 1) depuis xgstat.com (connecteur MCP, fichier data/xgstat.json)
     xs = os.path.join(DATA, "xgstat.json")
@@ -247,7 +249,7 @@ def main():
             if pid in P and v.get("minutes"): P[pid]["xg"] = v
     out = {"meta": {"season": SEASON, "prevSeason": PREV, "updated": raw.get("fetchedAt") or time.strftime("%Y-%m-%dT%H:%M:%SZ"),
                     "sources": ["asmonaco.com"] + (["understat.com"] if shots else []) + (["xgstat.com"] if xg_meta else []), "xg": xg_meta},
-           "players": players, "matches": matches, "fixtures": fixtures, "standings": standings, "shots": shots, "widgets": widgets}
+           "players": players, "matches": matches, "fixtures": fixtures, "standings": standings, "shots": shots, "widgets": widgets, "youth": youth}
     js = "window.MS_DATA=" + json.dumps(out, ensure_ascii=False, separators=(",", ":")) + ";\n"
     open(os.path.join(DATA, "data.js"), "w", encoding="utf-8").write(js)
     print(f"data.js : {len(players)} joueurs, {len(matches)} matchs, {len(fixtures)} à venir, {len(standings)} équipes au classement")

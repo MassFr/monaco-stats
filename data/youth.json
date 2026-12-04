@@ -1,0 +1,1212 @@
+{
+ "u19": {
+  "label": "U19",
+  "url": "https://www.asmonaco.com/fr/academy/u19/resultats",
+  "competition": "Championnat National U19 - Journée 13",
+  "results": [
+   {
+    "date": "2026-11-29",
+    "comp": "Championnat National U19 - Journée 13",
+    "venue": "Stade Didier-Deschamps",
+    "time": "14:30",
+    "home": "US Cap d'Ail U19",
+    "hg": 2,
+    "away": "AS Monaco U19",
+    "ag": 4
+   },
+   {
+    "date": "2026-11-21",
+    "comp": "Championnat National U19 - Journée 12",
+    "venue": "Stade Paul-Antoniotti",
+    "time": "15:00",
+    "home": "FC Borgo U19",
+    "hg": 0,
+    "away": "AS Monaco U19",
+    "ag": 3
+   },
+   {
+    "date": "2026-11-15",
+    "comp": "Championnat National U19 - Journée 11",
+    "venue": "Stade du Prince Héréditaire Jacques",
+    "time": "15:30",
+    "home": "AS Monaco U19",
+    "hg": 3,
+    "away": "SC Bastia U19",
+    "ag": 1
+   },
+   {
+    "date": "2026-11-08",
+    "comp": "Championnat National U19 - Journée 10",
+    "venue": "Stade de la Présidente Terrain Synthétique",
+    "time": "11:00",
+    "home": "AS Béziers U19",
+    "hg": 1,
+    "away": "AS Monaco U19",
+    "ag": 0
+   },
+   {
+    "date": "2026-11-01",
+    "comp": "Championnat National U19 - Journée 9",
+    "venue": "Stade du Prince Héréditaire Jacques",
+    "time": "11:00",
+    "home": "AS Monaco U19",
+    "hg": 2,
+    "away": "AS Saint-Etienne U19",
+    "ag": 1
+   },
+   {
+    "date": "2026-10-17",
+    "comp": "Championnat National U19 - Journée 8",
+    "venue": "Stade Municipal du Rove",
+    "time": "17:00",
+    "home": "O. Rovenain U19",
+    "hg": 3,
+    "away": "AS Monaco U19",
+    "ag": 1
+   },
+   {
+    "date": "2026-10-14",
+    "comp": "Championnat National U19 - Journée 6",
+    "venue": "Stade OM Campus Terrain Roger Scotti",
+    "time": "15:00",
+    "home": "O. de Marseille U19",
+    "hg": 5,
+    "away": "AS Monaco U19",
+    "ag": 0
+   },
+   {
+    "date": "2026-10-11",
+    "comp": "Championnat National U19 - Journée 7",
+    "venue": "Stade du Prince Héréditaire Jacques",
+    "time": "15:00",
+    "home": "AS Monaco U19",
+    "hg": 4,
+    "away": "Balma SC U19",
+    "ag": 0
+   },
+   {
+    "date": "2026-09-20",
+    "comp": "Championnat National U19 - Journée 5",
+    "venue": "Stade du Prince Héréditaire Jacques",
+    "time": "15:00",
+    "home": "AS Monaco U19",
+    "hg": 6,
+    "away": "Montpellier U19",
+    "ag": 2
+   },
+   {
+    "date": "2026-09-12",
+    "comp": "Championnat National U19 - Journée 4",
+    "venue": "Stade Jo Bigi",
+    "time": "14:30",
+    "home": "Gazélec Ajaccio U19",
+    "hg": 0,
+    "away": "AS Monaco U19",
+    "ag": 2
+   },
+   {
+    "date": "2026-09-06",
+    "comp": "Championnat National U19 - Journée 3",
+    "venue": "Stade du Prince Héréditaire Jacques",
+    "time": "17:30",
+    "home": "AS Monaco U19",
+    "hg": 1,
+    "away": "OGC Nice U19",
+    "ag": 0
+   },
+   {
+    "date": "2026-08-30",
+    "comp": "Championnat National U19 - Journée 2",
+    "venue": "Stade Bob-Rémond",
+    "time": "15:00",
+    "home": "Cavigal Nice U19",
+    "hg": 1,
+    "away": "AS Monaco U19",
+    "ag": 4
+   },
+   {
+    "date": "2026-08-23",
+    "comp": "Championnat National U19 - Journée 1",
+    "venue": "Stade du Prince Héréditaire Jacques",
+    "time": "11:00",
+    "home": "AS Monaco U19",
+    "hg": 2,
+    "away": "US Colomiers U19",
+    "ag": 0
+   },
+   {
+    "date": "2026-08-15",
+    "comp": "Amical",
+    "venue": "Centre de Performance AS Monaco",
+    "time": "11:00",
+    "home": "AS Monaco U19",
+    "hg": 0,
+    "away": "O. de Marseille U19",
+    "ag": 4
+   },
+   {
+    "date": "2026-08-12",
+    "comp": "Amical",
+    "venue": "Stade Intercommunal Beaulieu",
+    "time": "19:30",
+    "home": "Riviera FC",
+    "hg": 2,
+    "away": "AS Monaco U19",
+    "ag": 0
+   },
+   {
+    "date": "2026-08-08",
+    "comp": "Amical",
+    "venue": "Stade Didier Deschamps",
+    "time": "09:00",
+    "home": "US Cap d'Ail U19",
+    "hg": 4,
+    "away": "AS Monaco U19",
+    "ag": 9
+   },
+   {
+    "date": "2026-07-31",
+    "comp": "Amical",
+    "venue": "Stade du Moulin",
+    "time": "16:00",
+    "home": "AS Monaco U19",
+    "hg": 4,
+    "away": "Toulouse FC U19",
+    "ag": 1
+   },
+   {
+    "date": "2026-07-25",
+    "comp": "Amical",
+    "venue": "Stade du Prince Héréditaire Jacques",
+    "time": "10:00",
+    "home": "AS Monaco U19",
+    "hg": 2,
+    "away": "AS Monaco R1",
+    "ag": 2
+   }
+  ],
+  "fixtures": [
+   {
+    "date": "2026-12-05",
+    "comp": "Championnat National U19 - Journée 14",
+    "venue": "Centre de Performance AS Monaco",
+    "time": "14:30",
+    "home": "AS Monaco U19",
+    "away": "Cavigal Nice U19"
+   },
+   {
+    "date": "2026-12-12",
+    "comp": "Coupe Gambardella - 1er Tour Fédéral",
+    "time": "14:30",
+    "home": "FC Borgo U19",
+    "away": "AS Monaco U19"
+   },
+   {
+    "date": "2026-12-17",
+    "comp": "Championnat National U19 - Journée 15",
+    "venue": "Stade André-Donati",
+    "time": "14:30",
+    "home": "OGC Nice U19",
+    "away": "AS Monaco U19"
+   },
+   {
+    "date": "2027-01-17",
+    "comp": "Championnat National U19 - Journée 16",
+    "venue": "Stade du Prince Héréditaire Jacques",
+    "time": "14:30",
+    "home": "AS Monaco U19",
+    "away": "Gazélec Ajaccio U19"
+   },
+   {
+    "date": "2027-01-24",
+    "comp": "Championnat National U19 - Journée 17",
+    "venue": "Centre d'entraînement Bernard-Gasset N° 7 - Terrain d'Honneur Mama-Ouattara",
+    "time": "14:30",
+    "home": "Montpellier U19",
+    "away": "AS Monaco U19"
+   },
+   {
+    "date": "2027-02-07",
+    "comp": "Championnat National U19 - Journée 18",
+    "venue": "Stade du Prince Héréditaire Jacques",
+    "time": "14:30",
+    "home": "AS Monaco U19",
+    "away": "O. de Marseille U19"
+   },
+   {
+    "date": "2027-02-14",
+    "comp": "Championnat National U19 - Journée 19",
+    "venue": "Complexe sportif Terrain Syntétique N° 4",
+    "time": "14:30",
+    "home": "Balma SC U19",
+    "away": "AS Monaco U19"
+   },
+   {
+    "date": "2027-03-07",
+    "comp": "Championnat National U19 - Journée 20",
+    "venue": "Stade du Prince Héréditaire Jacques",
+    "time": "15:00",
+    "home": "AS Monaco U19",
+    "away": "O. Rovenain U19"
+   },
+   {
+    "date": "2027-03-14",
+    "comp": "Championnat National U19 - Journée 21",
+    "venue": "Stade Aimé-Jacquet",
+    "time": "15:00",
+    "home": "AS Saint-Etienne U19",
+    "away": "AS Monaco U19"
+   },
+   {
+    "date": "2027-03-21",
+    "comp": "Championnat National U19 - Journée 22",
+    "venue": "Stade du Prince Héréditaire Jacques",
+    "time": "15:00",
+    "home": "AS Monaco U19",
+    "away": "AS Béziers U19"
+   },
+   {
+    "date": "2027-04-11",
+    "comp": "Championnat National U19 - Journée 23",
+    "venue": "Accademia Sporting Club di Bastia",
+    "time": "15:00",
+    "home": "SC Bastia U19",
+    "away": "AS Monaco U19"
+   },
+   {
+    "date": "2027-04-18",
+    "comp": "Championnat National U19 - Journée 24",
+    "venue": "Stade du Prince Héréditaire Jacques",
+    "time": "15:00",
+    "home": "AS Monaco U19",
+    "away": "FC Borgo U19"
+   },
+   {
+    "date": "2027-05-02",
+    "comp": "Championnat National U19 - Journée 25",
+    "venue": "Stade du Prince Héréditaire Jacques",
+    "time": "15:00",
+    "home": "AS Monaco U19",
+    "away": "US Cap d'Ail U19"
+   },
+   {
+    "date": "2027-05-09",
+    "comp": "Championnat National U19 - Journée 26",
+    "venue": "Complexe sportif Capitany N° 5",
+    "time": "15:00",
+    "home": "US Colomiers U19",
+    "away": "AS Monaco U19"
+   }
+  ],
+  "standings": [
+   {
+    "rank": 1,
+    "team": "Olympique Marseille U19",
+    "pts": 33,
+    "j": 13,
+    "v": 10,
+    "n": 3,
+    "d": 0,
+    "bp": 48,
+    "bc": 9,
+    "diff": 39,
+    "monaco": false
+   },
+   {
+    "rank": 2,
+    "team": "Monaco U19",
+    "pts": 30,
+    "j": 13,
+    "v": 10,
+    "n": 0,
+    "d": 3,
+    "bp": 32,
+    "bc": 16,
+    "diff": 16,
+    "monaco": true
+   },
+   {
+    "rank": 3,
+    "team": "Béziers U19",
+    "pts": 25,
+    "j": 12,
+    "v": 7,
+    "n": 4,
+    "d": 1,
+    "bp": 29,
+    "bc": 15,
+    "diff": 14,
+    "monaco": false
+   },
+   {
+    "rank": 4,
+    "team": "Nice U19",
+    "pts": 24,
+    "j": 13,
+    "v": 7,
+    "n": 3,
+    "d": 3,
+    "bp": 33,
+    "bc": 13,
+    "diff": 20,
+    "monaco": false
+   },
+   {
+    "rank": 5,
+    "team": "Olympique Rovenain U19",
+    "pts": 22,
+    "j": 13,
+    "v": 7,
+    "n": 2,
+    "d": 4,
+    "bp": 23,
+    "bc": 18,
+    "diff": 5,
+    "monaco": false
+   },
+   {
+    "rank": 6,
+    "team": "Balma U19",
+    "pts": 16,
+    "j": 13,
+    "v": 4,
+    "n": 4,
+    "d": 5,
+    "bp": 23,
+    "bc": 24,
+    "diff": -1,
+    "monaco": false
+   },
+   {
+    "rank": 7,
+    "team": "Cap d'Ail U19",
+    "pts": 15,
+    "j": 13,
+    "v": 4,
+    "n": 3,
+    "d": 6,
+    "bp": 20,
+    "bc": 31,
+    "diff": -11,
+    "monaco": false
+   },
+   {
+    "rank": 8,
+    "team": "Cavigal Nice U19",
+    "pts": 15,
+    "j": 13,
+    "v": 4,
+    "n": 4,
+    "d": 5,
+    "bp": 24,
+    "bc": 20,
+    "diff": 4,
+    "monaco": false
+   },
+   {
+    "rank": 9,
+    "team": "Bastia U19",
+    "pts": 15,
+    "j": 13,
+    "v": 4,
+    "n": 3,
+    "d": 6,
+    "bp": 21,
+    "bc": 25,
+    "diff": -4,
+    "monaco": false
+   },
+   {
+    "rank": 10,
+    "team": "Montpellier U19",
+    "pts": 15,
+    "j": 13,
+    "v": 4,
+    "n": 3,
+    "d": 6,
+    "bp": 20,
+    "bc": 29,
+    "diff": -9,
+    "monaco": false
+   },
+   {
+    "rank": 11,
+    "team": "Colomiers U19",
+    "pts": 14,
+    "j": 13,
+    "v": 4,
+    "n": 2,
+    "d": 7,
+    "bp": 21,
+    "bc": 30,
+    "diff": -9,
+    "monaco": false
+   },
+   {
+    "rank": 12,
+    "team": "Saint-Etienne U19",
+    "pts": 12,
+    "j": 13,
+    "v": 3,
+    "n": 3,
+    "d": 7,
+    "bp": 16,
+    "bc": 20,
+    "diff": -4,
+    "monaco": false
+   },
+   {
+    "rank": 13,
+    "team": "Gazélec Ajaccio U19",
+    "pts": 12,
+    "j": 12,
+    "v": 3,
+    "n": 3,
+    "d": 6,
+    "bp": 17,
+    "bc": 27,
+    "diff": -10,
+    "monaco": false
+   },
+   {
+    "rank": 14,
+    "team": "Borgo U19",
+    "pts": 1,
+    "j": 13,
+    "v": 0,
+    "n": 1,
+    "d": 12,
+    "bp": 6,
+    "bc": 56,
+    "diff": -50,
+    "monaco": false
+   }
+  ]
+ },
+ "u17": {
+  "label": "U17",
+  "url": "https://www.asmonaco.com/fr/academy/u17/resultats",
+  "competition": "Championnat National U17 - Journée 13",
+  "results": [
+   {
+    "date": "2026-11-29",
+    "comp": "Championnat National U17 - Journée 13",
+    "venue": "Stade Intercommunal Beaulieu",
+    "time": "11:00",
+    "home": "AS Monaco U17",
+    "hg": 2,
+    "away": "Clermont Foot 63 U17",
+    "ag": 3
+   },
+   {
+    "date": "2026-11-22",
+    "comp": "Championnat National U17 - Journée 12",
+    "venue": "Stade du Prince Héréditaire Jacques",
+    "time": "11:00",
+    "home": "AS Monaco U17",
+    "hg": 1,
+    "away": "Villefranche B U17",
+    "ag": 2
+   },
+   {
+    "date": "2026-11-15",
+    "comp": "Championnat National U17 - Journée 11",
+    "venue": "Stade Jacques Passelègue",
+    "time": "13:00",
+    "home": "Olympique Valence U17",
+    "hg": 1,
+    "away": "AS Monaco U17",
+    "ag": 1
+   },
+   {
+    "date": "2026-11-08",
+    "comp": "Championnat National U17 - Journée 10",
+    "venue": "Centre de Performance AS Monaco",
+    "time": "14:30",
+    "home": "AS Monaco U17",
+    "hg": 1,
+    "away": "Nîmes Olympique U17",
+    "ag": 2
+   },
+   {
+    "date": "2026-11-01",
+    "comp": "Championnat National U17 - Journée 9",
+    "venue": "Stade Auguste-Audibert 6",
+    "time": "14:30",
+    "home": "Istres FC U17",
+    "hg": 3,
+    "away": "AS Monaco U17",
+    "ag": 0
+   },
+   {
+    "date": "2026-10-17",
+    "comp": "Championnat National U17 - Journée 8",
+    "venue": "Stade du Prince Héréditaire Jacques",
+    "time": "15:00",
+    "home": "AS Monaco U17",
+    "hg": 7,
+    "away": "Gazélec Ajaccio U17",
+    "ag": 1
+   },
+   {
+    "date": "2026-10-11",
+    "comp": "Championnat National U17 - Journée 7",
+    "venue": "Stade Bob-Rémond",
+    "time": "15:00",
+    "home": "Cavigal Nice U17",
+    "hg": 4,
+    "away": "AS Monaco U17",
+    "ag": 0
+   },
+   {
+    "date": "2026-10-04",
+    "comp": "Championnat National U17 - Journée 6",
+    "venue": "Centre de Performance AS Monaco",
+    "time": "16:00",
+    "home": "AS Monaco U17",
+    "hg": 4,
+    "away": "SC Bastia U17",
+    "ag": 2
+   },
+   {
+    "date": "2026-09-20",
+    "comp": "Championnat National U17 - Journée 5",
+    "venue": "Stade Aimé-Jacquet",
+    "time": "11:00",
+    "home": "AS Saint-Etienne U17",
+    "hg": 0,
+    "away": "AS Monaco U17",
+    "ag": 2
+   },
+   {
+    "date": "2026-09-12",
+    "comp": "Championnat National U17 - Journée 4",
+    "venue": "Stade du Prince Héréditaire Jacques",
+    "time": "15:00",
+    "home": "AS Monaco U17",
+    "hg": 1,
+    "away": "AS Saint-Priest U17",
+    "ag": 1
+   },
+   {
+    "date": "2026-09-06",
+    "comp": "Championnat National U17 - Journée 3",
+    "venue": "Stade de la Pomme",
+    "time": "15:00",
+    "home": "SC Aubagne Air Bel U17",
+    "hg": 0,
+    "away": "AS Monaco U17",
+    "ag": 1
+   },
+   {
+    "date": "2026-08-30",
+    "comp": "Championnat National U17 - Journée 2",
+    "venue": "Stade du Prince Héréditaire Jacques",
+    "time": "11:00",
+    "home": "AS Monaco U17",
+    "hg": 0,
+    "away": "OGC Nice U17",
+    "ag": 1
+   },
+   {
+    "date": "2026-08-22",
+    "comp": "Championnat National U17 - Journée 1",
+    "venue": "Stade Dumè Luciani",
+    "time": "14:30",
+    "home": "AC Ajaccio U17",
+    "hg": 1,
+    "away": "AS Monaco U17",
+    "ag": 5
+   },
+   {
+    "date": "2026-08-14",
+    "comp": "Amical",
+    "time": "16:30",
+    "home": "Sampdoria U17",
+    "hg": 2,
+    "away": "AS Monaco U17",
+    "ag": 3
+   },
+   {
+    "date": "2026-08-08",
+    "comp": "Amical",
+    "time": "09:30",
+    "home": "OGC Nice U17",
+    "hg": 2,
+    "away": "AS Monaco U17",
+    "ag": 2
+   },
+   {
+    "date": "2026-07-31",
+    "comp": "Amical",
+    "venue": "Stade Georges-Carcassonne",
+    "time": "17:00",
+    "home": "AS Monaco U17",
+    "hg": 1,
+    "away": "O. Rovenain U17",
+    "ag": 0
+   }
+  ],
+  "fixtures": [
+   {
+    "date": "2026-12-05",
+    "comp": "Championnat National U17 - Journée 14",
+    "venue": "Stade André-Donati",
+    "time": "14:30",
+    "home": "OGC Nice U17",
+    "away": "AS Monaco U17"
+   },
+   {
+    "date": "2026-12-19",
+    "comp": "Championnat National U17 - Journée 15",
+    "venue": "Stade du Prince Héréditaire Jacques",
+    "time": "14:30",
+    "home": "AS Monaco U17",
+    "away": "SC Aubagne Air Bel U17"
+   },
+   {
+    "date": "2027-01-09",
+    "comp": "Amical",
+    "venue": "Stade Georges-Carcassonne",
+    "time": "16:00",
+    "home": "AS Monaco U17",
+    "away": "Montpellier U17"
+   },
+   {
+    "date": "2027-01-17",
+    "comp": "Championnat National U17 - Journée 16",
+    "venue": "Stade Jacques Joly 2",
+    "time": "14:30",
+    "home": "AS Saint-Priest U17",
+    "away": "AS Monaco U17"
+   },
+   {
+    "date": "2027-01-24",
+    "comp": "Championnat National U17 - Journée 17",
+    "venue": "Stade Intercommunal Beaulieu",
+    "time": "14:30",
+    "home": "AS Monaco U17",
+    "away": "AS Saint-Etienne U17"
+   },
+   {
+    "date": "2027-02-07",
+    "comp": "Championnat National U17 - Journée 18",
+    "venue": "Accademia Sporting Club di Bastia",
+    "time": "14:30",
+    "home": "SC Bastia U17",
+    "away": "AS Monaco U17"
+   },
+   {
+    "date": "2027-02-14",
+    "comp": "Championnat National U17 - Journée 19",
+    "venue": "Stade Intercommunal Beaulieu",
+    "time": "14:30",
+    "home": "AS Monaco U17",
+    "away": "Cavigal Nice U17"
+   },
+   {
+    "date": "2027-03-07",
+    "comp": "Championnat National U17 - Journée 20",
+    "venue": "Stade Jo Bigi",
+    "time": "15:00",
+    "home": "Gazélec Ajaccio U17",
+    "away": "AS Monaco U17"
+   },
+   {
+    "date": "2027-03-14",
+    "comp": "Championnat National U17 - Journée 21",
+    "venue": "Stade Intercommunal Beaulieu",
+    "time": "15:00",
+    "home": "AS Monaco U17",
+    "away": "Istres FC U17"
+   },
+   {
+    "date": "2027-03-21",
+    "comp": "Championnat National U17 - Journée 22",
+    "venue": "Stade des Antonins",
+    "time": "15:00",
+    "home": "Nîmes Olympique U17",
+    "away": "AS Monaco U17"
+   },
+   {
+    "date": "2027-04-11",
+    "comp": "Championnat National U17 - Journée 23",
+    "venue": "Stade Intercommunal Beaulieu",
+    "time": "15:00",
+    "home": "AS Monaco U17",
+    "away": "Olympique Valence U17"
+   },
+   {
+    "date": "2027-04-18",
+    "comp": "Championnat National U17 - Journée 24",
+    "venue": "Stade Pierre-Montmartin",
+    "time": "15:00",
+    "home": "Villefranche B U17",
+    "away": "AS Monaco U17"
+   },
+   {
+    "date": "2027-05-02",
+    "comp": "Championnat National U17 - Journée 25",
+    "venue": "Stade Gabriel-Montpied Terrain Annexe N° 2",
+    "time": "15:00",
+    "home": "Clermont Foot 63 U17",
+    "away": "AS Monaco U17"
+   },
+   {
+    "date": "2027-05-09",
+    "comp": "Championnat National U17 - Journée 26",
+    "venue": "Stade Intercommunal Beaulieu",
+    "time": "15:00",
+    "home": "AS Monaco U17",
+    "away": "AC Ajaccio U17"
+   }
+  ],
+  "standings": [
+   {
+    "rank": 1,
+    "team": "Nice U17",
+    "pts": 34,
+    "j": 13,
+    "v": 11,
+    "n": 1,
+    "d": 1,
+    "bp": 37,
+    "bc": 9,
+    "diff": 28,
+    "monaco": false
+   },
+   {
+    "rank": 2,
+    "team": "Nîmes U17",
+    "pts": 28,
+    "j": 13,
+    "v": 9,
+    "n": 1,
+    "d": 3,
+    "bp": 42,
+    "bc": 16,
+    "diff": 26,
+    "monaco": false
+   },
+   {
+    "rank": 3,
+    "team": "Clermont U17",
+    "pts": 25,
+    "j": 13,
+    "v": 8,
+    "n": 1,
+    "d": 4,
+    "bp": 29,
+    "bc": 19,
+    "diff": 10,
+    "monaco": false
+   },
+   {
+    "rank": 4,
+    "team": "Bastia U17",
+    "pts": 23,
+    "j": 13,
+    "v": 7,
+    "n": 2,
+    "d": 4,
+    "bp": 34,
+    "bc": 26,
+    "diff": 8,
+    "monaco": false
+   },
+   {
+    "rank": 5,
+    "team": "Saint-Etienne U17",
+    "pts": 22,
+    "j": 13,
+    "v": 6,
+    "n": 4,
+    "d": 3,
+    "bp": 26,
+    "bc": 20,
+    "diff": 6,
+    "monaco": false
+   },
+   {
+    "rank": 6,
+    "team": "Saint-Priest U17",
+    "pts": 20,
+    "j": 13,
+    "v": 6,
+    "n": 2,
+    "d": 5,
+    "bp": 30,
+    "bc": 19,
+    "diff": 11,
+    "monaco": false
+   },
+   {
+    "rank": 7,
+    "team": "Cavigal Nice U17",
+    "pts": 18,
+    "j": 13,
+    "v": 5,
+    "n": 3,
+    "d": 5,
+    "bp": 16,
+    "bc": 14,
+    "diff": 2,
+    "monaco": false
+   },
+   {
+    "rank": 8,
+    "team": "Valence U17",
+    "pts": 17,
+    "j": 13,
+    "v": 5,
+    "n": 2,
+    "d": 6,
+    "bp": 16,
+    "bc": 27,
+    "diff": -11,
+    "monaco": false
+   },
+   {
+    "rank": 9,
+    "team": "Villefranche B U17",
+    "pts": 17,
+    "j": 13,
+    "v": 5,
+    "n": 2,
+    "d": 6,
+    "bp": 24,
+    "bc": 24,
+    "diff": 0,
+    "monaco": false
+   },
+   {
+    "rank": 10,
+    "team": "Monaco U17",
+    "pts": 17,
+    "j": 13,
+    "v": 5,
+    "n": 2,
+    "d": 6,
+    "bp": 25,
+    "bc": 21,
+    "diff": 4,
+    "monaco": true
+   },
+   {
+    "rank": 11,
+    "team": "Istres U17",
+    "pts": 16,
+    "j": 13,
+    "v": 5,
+    "n": 1,
+    "d": 7,
+    "bp": 18,
+    "bc": 25,
+    "diff": -7,
+    "monaco": false
+   },
+   {
+    "rank": 12,
+    "team": "Aubagne Air Bel U17",
+    "pts": 14,
+    "j": 13,
+    "v": 4,
+    "n": 2,
+    "d": 7,
+    "bp": 14,
+    "bc": 20,
+    "diff": -6,
+    "monaco": false
+   },
+   {
+    "rank": 13,
+    "team": "Gazélec Ajaccio U17",
+    "pts": 7,
+    "j": 13,
+    "v": 2,
+    "n": 1,
+    "d": 10,
+    "bp": 16,
+    "bc": 40,
+    "diff": -24,
+    "monaco": false
+   },
+   {
+    "rank": 14,
+    "team": "Ajaccio U17",
+    "pts": 2,
+    "j": 13,
+    "v": 0,
+    "n": 2,
+    "d": 11,
+    "bp": 4,
+    "bc": 51,
+    "diff": -47,
+    "monaco": false
+   }
+  ]
+ },
+ "elite": {
+  "label": "Groupe élite",
+  "url": "https://www.asmonaco.com/fr/academy/groupe-elite/resultats",
+  "competition": "Premier League International Cup - Journée 3",
+  "results": [
+   {
+    "date": "2026-12-03",
+    "comp": "Premier League International Cup - Journée 3",
+    "venue": "Heritage Park",
+    "time": "20:00",
+    "home": "Middlesbrough U21",
+    "hg": 3,
+    "away": "AS MONACO",
+    "ag": 4
+   },
+   {
+    "date": "2026-11-25",
+    "comp": "Challenge Espoirs",
+    "venue": "Centre technique VAFC honneur",
+    "time": "14:30",
+    "home": "Valenciennes FC",
+    "hg": 1,
+    "away": "AS MONACO",
+    "ag": 1
+   },
+   {
+    "date": "2026-11-05",
+    "comp": "Amical",
+    "time": "20:00",
+    "home": "CS Fola Esch",
+    "hg": 1,
+    "away": "AS MONACO",
+    "ag": 4
+   },
+   {
+    "date": "2026-10-30",
+    "comp": "Premier League International Cup - Journée 2",
+    "venue": "Leigh Sports Village",
+    "time": "20:00",
+    "home": "Manchester United U21",
+    "hg": 2,
+    "away": "AS MONACO",
+    "ag": 3
+   },
+   {
+    "date": "2026-10-20",
+    "comp": "Premier League International Cup - Journée 1",
+    "venue": "Chigwell Construction Stadium",
+    "time": "20:00",
+    "home": "West Ham U21",
+    "hg": 1,
+    "away": "AS MONACO",
+    "ag": 5
+   },
+   {
+    "date": "2026-10-14",
+    "comp": "Challenge Espoirs",
+    "venue": "Centre de Performance AS Monaco",
+    "time": "14:30",
+    "home": "AS MONACO",
+    "hg": 10,
+    "away": "Hope Team",
+    "ag": 0
+   },
+   {
+    "date": "2026-09-16",
+    "comp": "Challenge Espoirs",
+    "venue": "Stade François Blin",
+    "time": "14:30",
+    "home": "RC LENS",
+    "hg": 2,
+    "away": "AS MONACO",
+    "ag": 2
+   },
+   {
+    "date": "2026-09-09",
+    "comp": "Amical",
+    "venue": "Centre de Performance AS Monaco",
+    "time": "17:30",
+    "home": "AS MONACO",
+    "hg": 3,
+    "away": "OGC NICE",
+    "ag": 2
+   },
+   {
+    "date": "2026-09-03",
+    "comp": "Amical",
+    "time": "18:00",
+    "home": "Legia Varsovie",
+    "hg": 2,
+    "away": "AS MONACO",
+    "ag": 2
+   },
+   {
+    "date": "2026-08-25",
+    "comp": "Amical",
+    "time": "15:30",
+    "home": "PARIS SG",
+    "hg": 2,
+    "away": "AS MONACO",
+    "ag": 1
+   },
+   {
+    "date": "2026-08-16",
+    "comp": "Otten Innovation Cup",
+    "time": "12:15",
+    "home": "Chelsea",
+    "hg": 1,
+    "away": "AS MONACO",
+    "ag": 0
+   },
+   {
+    "date": "2026-08-15",
+    "comp": "Otten Innovation Cup",
+    "time": "16:30",
+    "home": "AS MONACO",
+    "hg": 0,
+    "away": "Palmeiras SC",
+    "ag": 1
+   },
+   {
+    "date": "2026-08-15",
+    "comp": "Otten Innovation Cup",
+    "time": "11:45",
+    "home": "SL BENFICA",
+    "hg": 2,
+    "away": "AS MONACO",
+    "ag": 1
+   },
+   {
+    "date": "2026-08-14",
+    "comp": "Otten Innovation Cup",
+    "time": "19:15",
+    "home": "Chelsea",
+    "hg": 2,
+    "away": "AS MONACO",
+    "ag": 2
+   },
+   {
+    "date": "2026-08-14",
+    "comp": "Otten Innovation Cup",
+    "time": "15:15",
+    "home": "AS MONACO",
+    "hg": 2,
+    "away": "CLUB BRUGGE KV",
+    "ag": 0
+   },
+   {
+    "date": "2026-08-07",
+    "comp": "Amical",
+    "time": "16:30",
+    "home": "Juventus FC",
+    "hg": 1,
+    "away": "AS MONACO",
+    "ag": 2
+   },
+   {
+    "date": "2026-07-31",
+    "comp": "Amical",
+    "venue": "Stade du Moulin",
+    "time": "18:15",
+    "home": "AS MONACO",
+    "hg": 2,
+    "away": "TOULOUSE FC",
+    "ag": 2
+   },
+   {
+    "date": "2026-07-24",
+    "comp": "Amical",
+    "venue": "Centre de Performance AS Monaco",
+    "time": "17:00",
+    "home": "AS MONACO",
+    "hg": 0,
+    "away": "Fréjus Saint-Raphaël",
+    "ag": 1
+   },
+   {
+    "date": "2026-07-17",
+    "comp": "Amical",
+    "venue": "Centre de Performance AS Monaco",
+    "time": "17:00",
+    "home": "AS MONACO",
+    "hg": 1,
+    "away": "Toulon",
+    "ag": 2
+   }
+  ],
+  "fixtures": [
+   {
+    "date": "2026-12-09",
+    "comp": "Amical",
+    "venue": "Centre de Performance AS Monaco",
+    "time": "16:00",
+    "home": "AS MONACO",
+    "away": "FC Lucerne"
+   },
+   {
+    "date": "2026-12-16",
+    "comp": "Challenge Espoirs",
+    "venue": "Centre de Performance AS Monaco",
+    "time": "11:00",
+    "home": "AS MONACO",
+    "away": "PARIS FC"
+   },
+   {
+    "date": "2027-01-12",
+    "comp": "Amical",
+    "venue": "Centre de Performance AS Monaco",
+    "time": "14:30",
+    "home": "AS MONACO",
+    "away": "Academie Mohammed VI"
+   },
+   {
+    "date": "2027-01-20",
+    "comp": "Challenge Espoirs",
+    "venue": "Centre de Performance AS Monaco",
+    "time": "14:30",
+    "home": "AS MONACO",
+    "away": "AJ AUXERRE"
+   },
+   {
+    "date": "2027-01-27",
+    "comp": "Premier League International Cup - Journée 4",
+    "venue": "Staplewood Training Ground",
+    "time": "20:00",
+    "home": "Southampton U21",
+    "away": "AS MONACO"
+   },
+   {
+    "date": "2027-02-03",
+    "comp": "Challenge Espoirs",
+    "venue": "Centre de Performance AS Monaco",
+    "time": "14:30",
+    "home": "AS MONACO",
+    "away": "STADE RENNAIS FC"
+   },
+   {
+    "date": "2027-02-17",
+    "comp": "Amical",
+    "venue": "Centre de Performance AS Monaco",
+    "time": "15:00",
+    "home": "AS MONACO",
+    "away": "O. MARSEILLE"
+   },
+   {
+    "date": "2027-03-10",
+    "comp": "Amical",
+    "venue": "Centre de Performance AS Monaco",
+    "time": "15:00",
+    "home": "AS MONACO",
+    "away": "PARIS SG"
+   },
+   {
+    "date": "2027-04-21",
+    "comp": "Amical",
+    "venue": "Centre de Performance AS Monaco",
+    "time": "15:00",
+    "home": "AS MONACO",
+    "away": "RC LENS"
+   }
+  ],
+  "standings": []
+ }
+}
