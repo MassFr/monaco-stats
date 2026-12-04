@@ -14,7 +14,8 @@ jobs:
         with: { python-version: "3.12" }
       - name: Données asmonaco.com
         run: python3 scripts/fetch_asmonaco.py
-        run: python scripts/fetch_youth.py
+      - name: Résultats des jeunes
+        run: python3 scripts/fetch_youth.py
       - name: Tirs et xG Understat (ignoré si indisponible)
         run: python3 scripts/fetch_understat.py || true
       - name: Construire data.js
