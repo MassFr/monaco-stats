@@ -1,0 +1,35 @@
+{
+ "_note": "Joueurs prêtés par l'AS Monaco (annonces officielles relayées par la presse, été 2026). Les stats au club de prêt ne sont pas publiées par une source gratuite autorisée : remplis apps / min / buts à la main si tu veux les afficher, puis relance build_data.py.",
+ "loans": [
+  {
+   "name": "Thilo Kehrer",
+   "pos": "D",
+   "club": "Ajax Amsterdam",
+   "country": "Pays-Bas",
+   "since": "2026-09-02",
+   "apps": null,
+   "min": null,
+   "goals": null
+  },
+  {
+   "name": "Yann Liénard",
+   "pos": "G",
+   "club": "Cercle Bruges",
+   "country": "Belgique",
+   "since": "2026-09-03",
+   "apps": null,
+   "min": null,
+   "goals": null
+  },
+  {
+   "name": "Lucas Michal",
+   "pos": "A",
+   "club": "Cercle Bruges",
+   "country": "Belgique",
+   "since": "2026-07-30",
+   "apps": null,
+   "min": null,
+   "goals": null
+  }
+ ]
+}

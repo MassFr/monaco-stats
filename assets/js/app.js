@@ -59,7 +59,7 @@ const noteClass = v => v >= 7.5 ? 'hi' : v >= 6.5 ? 'mid' : 'lo';
 
 /* ---------- header / footer ---------- */
 function header(active) {
-  const links = [['index.html', 'Accueil'], ['joueurs.html', 'Joueurs'], ['matchs.html', 'Matchs'], ['classements.html', 'Classements'], ['comparer.html', 'Comparer'], ['jeunes.html', 'Jeunes']];
+  const links = [['index.html', 'Accueil'], ['joueurs.html', 'Joueurs'], ['matchs.html', 'Matchs'], ['classements.html', 'Classements'], ['comparer.html', 'Comparer'], ['jeunes.html', 'Jeunes'], ['dossiers.html', 'Dossiers']];
   const h = document.createElement('header');
   h.className = 'top';
   h.innerHTML = `<a class="logo" href="index.html"><i></i><span>Monaco Stats</span></a>

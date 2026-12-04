@@ -1,0 +1,15 @@
+{"_source": "Wikipédia, « List of AS Monaco FC seasons » (CC BY-SA 4.0) : championnat uniquement.",
+ "seasons": [
+  {"season": "1977/78", "tag": "Champion (promu)", "p": 38, "w": 22, "d": 9, "l": 7, "gf": 79, "ga": 46, "pos": 1, "scorer": "Delio Onnis", "sg": 29, "europe": ""},
+  {"season": "1981/82", "tag": "Champion", "p": 38, "w": 24, "d": 7, "l": 7, "gf": 70, "ga": 29, "pos": 1, "scorer": "Ralf Edström", "sg": 15, "europe": "Coupe UEFA (1er tour)"},
+  {"season": "1987/88", "tag": "Champion (Wenger)", "p": 38, "w": 20, "d": 12, "l": 6, "gf": 53, "ga": 29, "pos": 1, "scorer": "Mark Hateley", "sg": 14, "europe": ""},
+  {"season": "1990/91", "tag": "Coupe de France", "p": 38, "w": 20, "d": 11, "l": 7, "gf": 51, "ga": 30, "pos": 2, "scorer": "George Weah", "sg": 10, "europe": "Coupe UEFA (8es)"},
+  {"season": "1996/97", "tag": "Champion", "p": 38, "w": 23, "d": 10, "l": 5, "gf": 69, "ga": 30, "pos": 1, "scorer": "Sonny Anderson", "sg": 19, "europe": "Coupe UEFA (demi-finale)"},
+  {"season": "1999/00", "tag": "Champion", "p": 34, "w": 20, "d": 5, "l": 9, "gf": 69, "ga": 38, "pos": 1, "scorer": "David Trezeguet", "sg": 22, "europe": "Coupe UEFA (8es)"},
+  {"season": "2003/04", "tag": "Finale de Ligue des champions", "p": 38, "w": 21, "d": 12, "l": 5, "gf": 59, "ga": 30, "pos": 3, "scorer": "Ludovic Giuly", "sg": 13, "europe": "Ligue des champions (finale)"},
+  {"season": "2013/14", "tag": "Retour en L1", "p": 38, "w": 23, "d": 11, "l": 4, "gf": 64, "ga": 31, "pos": 2, "scorer": "Emmanuel Rivière", "sg": 10, "europe": ""},
+  {"season": "2016/17", "tag": "Champion (107 buts)", "p": 38, "w": 30, "d": 5, "l": 3, "gf": 107, "ga": 31, "pos": 1, "scorer": "Radamel Falcao", "sg": 21, "europe": "Ligue des champions (demi-finale)"},
+  {"season": "2017/18", "tag": "Vice-champion", "p": 38, "w": 24, "d": 8, "l": 6, "gf": 85, "ga": 45, "pos": 2, "scorer": "Radamel Falcao", "sg": 18, "europe": "Ligue des champions (poules)"},
+  {"season": "2024/25", "tag": "3e", "p": 34, "w": 18, "d": 7, "l": 9, "gf": 63, "ga": 41, "pos": 3, "scorer": "Mika Biereth", "sg": 13, "europe": "Ligue des champions (barrages)"},
+  {"season": "2025/26", "tag": "Saison dernière", "p": 34, "w": 16, "d": 6, "l": 12, "gf": 60, "ga": 54, "pos": 7, "scorer": "Folarin Balogun", "sg": 13, "europe": "Ligue des champions (barrages)"}
+ ]}

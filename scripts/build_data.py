@@ -113,6 +113,13 @@ def main():
         c = card_info(card["tokens"])
         if "homeGoals" not in c: continue
         dm = by_href.get(card.get("href") or "", {})
+        # le club réutilise parfois l'adresse d'un match de la saison passée (même affiche) : on vérifie la date
+        stale = False
+        if dm and dm.get("date") and c.get("date"):
+            from datetime import date as _d
+            if abs((_d.fromisoformat(dm["date"]) - _d.fromisoformat(c["date"])).days) > 3:
+                print(f"  page de match périmée ignorée : {card.get('href')} (page du {dm['date']}, match du {c['date']})")
+                dm, stale = {"id": dm.get("id")}, True
         mid = dm.get("id") or f"{c['date']}-{'-'.join(norm(c['home'] + ' ' + c['away']))}"
         home, away = c["home"], c["away"]
         mh = is_monaco(home)
@@ -124,7 +131,8 @@ def main():
              "monacoHome": mh, "opponent": nice_team(away if mh else home), "gf": gf, "ga": ga,
              "result": "V" if gf > ga else "N" if gf == ga else "D", "url": dm.get("url"),
              "teamStats": dm.get("teamStats", {}), "events": dm.get("events", []), "lineup": [], "lineupOpp": [],
-             "scorers": [], "scorersOpp": []}
+             "scorers": [], "scorersOpp": [], "noDetails": stale or not dm.get("lineups")}
+        if stale: m["id"] = f"{c['date']}-{m['id']}"
         # orient team stats to [monaco, opp]
         if not mh: m["teamStats"] = {k: v[::-1] for k, v in m["teamStats"].items()}
         for lu in dm.get("lineups", []):
@@ -238,6 +246,8 @@ def main():
             if pl["id"] in sofa.get("players", {}): pl["sofa"] = sofa["players"][pl["id"]]
     yf = os.path.join(DATA, "youth.json")
     youth = json.load(open(yf, encoding="utf-8")) if os.path.exists(yf) else {}
+    rd = lambda n: json.load(open(os.path.join(DATA, n), encoding="utf-8")) if os.path.exists(os.path.join(DATA, n)) else {}
+    history, loans = rd("history.json"), rd("prets.json").get("loans", [])
     print(f"notes : {rated}, widgets : {len(widgets['team'])} équipe, {len(widgets['players'])} joueurs, {len(widgets['matches'])} matchs")
     # xG par joueur (Ligue 1) depuis xgstat.com (connecteur MCP, fichier data/xgstat.json)
     xs = os.path.join(DATA, "xgstat.json")
@@ -249,7 +259,7 @@ def main():
             if pid in P and v.get("minutes"): P[pid]["xg"] = v
     out = {"meta": {"season": SEASON, "prevSeason": PREV, "updated": raw.get("fetchedAt") or time.strftime("%Y-%m-%dT%H:%M:%SZ"),
                     "sources": ["asmonaco.com"] + (["understat.com"] if shots else []) + (["xgstat.com"] if xg_meta else []), "xg": xg_meta},
-           "players": players, "matches": matches, "fixtures": fixtures, "standings": standings, "shots": shots, "widgets": widgets, "youth": youth}
+           "players": players, "matches": matches, "fixtures": fixtures, "standings": standings, "shots": shots, "widgets": widgets, "youth": youth, "history": history, "loans": loans}
     js = "window.MS_DATA=" + json.dumps(out, ensure_ascii=False, separators=(",", ":")) + ";\n"
     open(os.path.join(DATA, "data.js"), "w", encoding="utf-8").write(js)
     print(f"data.js : {len(players)} joueurs, {len(matches)} matchs, {len(fixtures)} à venir, {len(standings)} équipes au classement")
