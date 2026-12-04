@@ -1,0 +1,19 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Monaco Stats · Matchs</title><link rel="stylesheet" href="assets/css/style.css"></head><body>
+<main class="page">
+ <div class="row between" style="flex-wrap:wrap;gap:10px"><div class="sec" data-i="Résultats">Résultats</div><div class="tabs" id="ctabs"></div></div>
+ <div class="grid">
+  <div class="card"><div style="overflow-x:auto"><table id="res"></table></div></div>
+  <div style="display:flex;flex-direction:column;gap:20px">
+   <div class="card"><h2><span data-i="Classement">Classement</span> <small>Ligue 1 · source club</small></h2><div style="overflow-x:auto"><table id="stand"></table></div></div>
+   <div class="card"><h2>Monaco vs le reste de la L1</h2><p class="d">Où se situe Monaco par rapport à la moyenne des autres clubs.</p><div class="bars" id="vsl1"></div></div>
+  </div>
+ </div>
+ <div class="g2">
+  <div class="card"><h2>Buts par tranche de 15 minutes <small>Monaco, matchs officiels</small></h2><p class="d">Rouge : marqués. Gris : encaissés.</p><svg id="periods" width="100%"></svg></div>
+  <div class="card"><h2>Domicile / extérieur</h2><div id="ha"></div></div>
+ </div>
+ <div class="sec" data-i="Calendrier">Calendrier</div>
+ <div class="card"><div style="overflow-x:auto"><table id="fix"></table></div><div class="row" style="margin-top:12px"><button class="btn" id="ics">📅 Ajouter à mon agenda (.ics)</button></div></div>
+</main>
+<script src="data/data.js"></script><script src="assets/js/app.js"></script><script src="assets/js/matches.js"></script></body></html>

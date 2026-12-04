@@ -1,0 +1,18 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Monaco Stats · Match</title><link rel="stylesheet" href="assets/css/style.css"></head><body>
+<main class="page">
+ <div class="hero" id="head"></div>
+ <div class="grid">
+  <div class="card"><h2><span data-i="Composition">Composition</span> <small id="formation"></small></h2><p class="d">Onze de départ publié par le club. Cliquer sur un joueur ouvre sa fiche.</p><div class="pitchwrap"><canvas id="pitch" width="1180" height="760"></canvas></div><div id="bench" class="small" style="margin-top:10px"></div></div>
+  <div class="card"><h2><span data-i="Statistiques d'équipe">Statistiques d'équipe</span></h2><div class="bars" id="bars"></div></div>
+ </div>
+ <div class="g2">
+  <div class="card"><h2><span data-i="Événements">Événements</span> <small>Buts, cartons, changements</small></h2><ul class="timeline" id="tl"></ul></div>
+  <div class="card"><h2><span data-i="Résumé du match">Résumé du match</span> <small>Généré automatiquement</small></h2><div class="prose" id="sum"></div>
+   <h2 style="margin-top:18px">Carte des tirs et xG <small>Ligue 1</small></h2><div class="empty" id="shots"><b>Bientôt disponible</b>Positions et xG de chaque tir via Understat (en maintenance). Le club donne seulement les totaux.</div>
+   <h2 style="margin-top:18px">Sofascore <small>compos et notes</small></h2><div id="sofa"></div>
+   <h2 style="margin-top:18px">Liens</h2><div class="links" id="links"></div></div>
+ </div>
+ <div class="card"><h2>Temps de jeu des joueurs de Monaco</h2><div style="overflow-x:auto"><table id="mins"></table></div></div>
+</main>
+<script src="data/data.js"></script><script src="assets/js/app.js"></script><script src="assets/js/match.js"></script></body></html>

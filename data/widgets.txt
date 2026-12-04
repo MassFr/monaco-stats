@@ -1,0 +1,7 @@
+# Widgets Sofascore officiels (gratuits). Une ligne par widget :  cible | code iframe copié depuis Sofascore
+# cible = equipe  (accueil et classements : « Meilleurs joueurs », classement…)
+#       = joueur:<id du joueur sur ce site>   ex. joueur:folarin-balogun
+#       = match:<id du match sur ce site>     ex. match:heart-of-midlothian-fc-as-monaco
+# Sur sofascore.com : bouton « Partager » / « Intégrer » (ou </>) sur la page → copier le code <iframe …>.
+# Exemple :
+# joueur:folarin-balogun | <iframe width="100%" height="400" src="https://widgets.sofascore.com/..." frameborder="0"></iframe>

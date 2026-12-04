@@ -1,0 +1,16 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Monaco Stats · Classements</title><link rel="stylesheet" href="assets/css/style.css"></head><body>
+<main class="page">
+ <div class="row between" style="flex-wrap:wrap"><div class="sec" data-i="Équipe de la saison">Équipe de la saison</div><div class="tabs" id="ctabs"></div></div>
+ <div class="grid">
+  <div class="card"><h2>4-3-3 type <small id="tots"></small></h2><p class="d">Les meilleurs à leur poste selon l'indice de contribution (au moins 25 % des minutes possibles). Cliquer sur un joueur pour sa fiche.</p><div class="pitchwrap"><canvas id="xi" width="760" height="1000" style="max-width:520px;margin:0 auto"></canvas></div></div>
+  <div class="card"><h2>Indice de contribution <small>Classement interne</small></h2><p class="d">Calcul maison à partir des stats officielles par 90 min (buts, passes décisives, duels, récupérations, interceptions, passes clés), pondéré selon le poste et le temps de jeu. Ce n'est pas une note officielle.</p><div style="overflow-x:auto"><table id="imp"></table></div></div>
+ </div>
+ <div class="sec">Leaders de l'effectif</div>
+ <div class="g3" id="leaders"></div>
+ <div class="g2">
+  <div class="card"><h2>Temps de jeu <small>Part des minutes possibles</small></h2><svg id="mins" width="100%"></svg></div>
+  <div class="card"><h2>Joueurs du mois <small>Calcul maison</small></h2><p class="d">3 points par but + 1 point par 90 minutes, d'après les compositions et buteurs publiés.</p><div style="overflow-x:auto"><table id="months"></table></div></div>
+ </div>
+</main>
+<script src="data/data.js"></script><script src="assets/js/app.js"></script><script src="assets/js/rankings.js"></script></body></html>

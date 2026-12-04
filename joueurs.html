@@ -1,0 +1,29 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Monaco Stats · Joueurs</title><link rel="stylesheet" href="assets/css/style.css"></head><body>
+<main class="page">
+ <div class="row between" style="flex-wrap:wrap;gap:10px"><div class="sec" data-i="Joueurs">Joueurs</div>
+  <div class="row" style="flex-wrap:wrap;gap:8px"><select class="f" id="season"></select><select class="f" id="comp"></select><select class="f" id="pos"><option value="">Tous les postes</option><option value="G">Gardiens</option><option value="D">Défenseurs</option><option value="M">Milieux</option><option value="A">Attaquants</option></select>
+  <select class="f" id="mode"><option value="tot">Totaux</option><option value="p90">Par 90 min</option></select><input class="f" id="minmin" type="number" value="0" min="0" step="90" style="width:90px;border:1px solid var(--line);border-radius:9px;padding:8px;background:var(--card)" title="Minutes minimum">
+  <button class="btn" id="csv">⬇ CSV</button></div></div>
+ <div class="card"><div style="overflow-x:auto"><table id="tbl"></table></div><p class="small" style="margin-top:10px">Cliquer sur un en-tête pour trier. Source : stats officielles asmonaco.com.</p></div>
+</main>
+<script src="data/data.js"></script><script src="assets/js/app.js"></script><script>
+header('joueurs.html');
+const COLS = [['apps','M'],['starts','Tit.'],['min','Min'],['goals','Buts'],['assists','PD'],['shots','Tirs'],['shotsOn','Cadrés'],['keyPasses','P. clés'],['passes','Passes'],['passPct','% passes',1],['duelsWon','Duels G'],['duelsPct','% duels',1],['tackles','Tacles'],['interceptions','Interc.'],['recoveries','Récup.'],['touches','Touches'],['xg','xG L1',2],['rating','Note L1',1]];
+let sortK = 'min', dir = -1;
+$('#season').innerHTML = [SEASON, PREV].map(s => `<option>${s}</option>`).join('');
+$('#comp').innerHTML = COMPS.map(([c, l]) => `<option value="${c}">${l}</option>`).join('');
+const rowsOf = () => { const se = $('#season').value, c = $('#comp').value, p90 = $('#mode').value === 'p90', mm = +$('#minmin').value || 0;
+  return proPlayers().filter(p => !$('#pos').value || p.posCode === $('#pos').value).map(p => { const s = st(p, se, c); return { p, s, v: k => { if (k === 'xg' || k === 'rating') return se === SEASON ? (p.xg?.[k === 'xg' ? 'xG' : 'rating'] ?? 0) : 0; const raw = s[k] ?? 0; return p90 && !COLS.find(x => x[0] === k)?.[2] && !['apps','starts','min'].includes(k) ? per90(raw, s.min) : raw; } }; }).filter(r => (r.s.min || 0) >= mm); };
+function render() {
+  const p90 = $('#mode').value === 'p90';
+  const rs = rowsOf().sort((a, b) => dir * ((sortK === 'name' ? a.p.last.localeCompare(b.p.last) : a.v(sortK) - b.v(sortK))));
+  const best = Object.fromEntries(COLS.map(([k]) => [k, Math.max(...rs.map(r => r.v(k)))]));
+  $('#tbl').innerHTML = `<thead><tr><th class="s" data-k="name">Joueur</th><th>Poste</th>${COLS.map(([k, l]) => `<th class="s r" data-k="${k}">${l}${sortK === k ? (dir < 0 ? ' ▼' : ' ▲') : ''}</th>`).join('')}</tr></thead><tbody>` +
+   rs.map(r => `<tr><td style="white-space:nowrap">${photoTag(r.p)} <a class="lnk" href="${playerLink(r.p)}">${esc(r.p.name)}</a></td><td><span class="pos-chip">${r.p.posCode}</span></td>${COLS.map(([k,,pc]) => { const v = r.v(k); return `<td class="r" style="${v && v === best[k] ? 'color:var(--red);font-weight:800' : ''}">${k === 'xg' ? nf(v, 2) : k === 'rating' ? (v ? nf(v, 1) : '–') : p90 && !pc && !['apps','starts','min'].includes(k) ? nf(v, 2) : nf(v)}</td>`; }).join('')}</tr>`).join('') + '</tbody>';
+  $$('th.s').forEach(th => th.onclick = () => { const k = th.dataset.k; dir = sortK === k ? -dir : -1; sortK = k; render(); });
+}
+$$('select,input').forEach(e => e.addEventListener('change', render));
+$('#csv').onclick = () => downloadCSV(`monaco-joueurs-${$('#season').value.replace('/','-')}.csv`, [['joueur','poste',...COLS.map(c => c[1])], ...rowsOf().map(r => [r.p.name, r.p.posCode, ...COLS.map(([k]) => r.v(k))])]);
+render();
+</script></body></html>
