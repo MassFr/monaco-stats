@@ -13,7 +13,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Monaco Stats · Joueurs">
 <meta name="twitter:description" content="Tous les joueurs de l'AS Monaco et leurs stats officielles de la saison.">
-<meta name="twitter:image" content="https://massfr.github.io/monaco-stats/assets/img/partage.png"><link rel="stylesheet" href="assets/css/style.css?v=20261205-0035"></head><body>
+<meta name="twitter:image" content="https://massfr.github.io/monaco-stats/assets/img/partage.png"><link rel="stylesheet" href="assets/css/style.css?v=20261205-0400"></head><body>
 <main class="page">
  <div class="row between" style="flex-wrap:wrap;gap:10px"><div class="sec" data-i="Joueurs">Joueurs</div>
   <div class="row" style="flex-wrap:wrap;gap:8px"><select class="f" id="season"></select><select class="f" id="comp"></select><select class="f" id="pos"><option value="">Tous les postes</option><option value="G">Gardiens</option><option value="D">Défenseurs</option><option value="M">Milieux</option><option value="A">Attaquants</option></select>
@@ -21,7 +21,7 @@
   <button class="btn" id="csv">⬇ CSV</button></div></div>
  <div class="card"><div style="overflow-x:auto"><table id="tbl"></table></div><p class="small" style="margin-top:10px">Cliquer sur un en-tête pour trier. Source : stats officielles asmonaco.com.</p></div>
 </main>
-<script src="data/data.js?v=20261205-0035"></script><script src="assets/js/app.js?v=20261205-0035"></script><script>
+<script src="data/data.js?v=20261205-0400"></script><script src="assets/js/app.js?v=20261205-0400"></script><script>
 header('joueurs.html');
 const COLS = [['apps','M'],['starts','Tit.'],['min','Min'],['goals','Buts'],['assists','PD'],['shots','Tirs'],['shotsOn','Cadrés'],['keyPasses','P. clés'],['passes','Passes'],['passPct','% passes',1],['duelsWon','Duels G'],['duelsPct','% duels',1],['tackles','Tacles'],['interceptions','Interc.'],['recoveries','Récup.'],['touches','Touches'],['xg','xG L1',2],['rating','Note L1',1]];
 let sortK = 'min', dir = -1;
