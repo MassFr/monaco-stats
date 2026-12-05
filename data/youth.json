@@ -2,8 +2,16 @@
  "u19": {
   "label": "U19",
   "url": "https://www.asmonaco.com/fr/academy/u19/resultats",
-  "competition": "Championnat National U19 - Journée 13",
+  "competition": "Championnat National U19 - Journée 14",
   "results": [
+   {
+    "date": "2026-12-05",
+    "comp": "Championnat National U19 - Journée 14",
+    "venue": "Centre de Performance AS Monaco",
+    "time": "14:30",
+    "home": "AS Monaco U19",
+    "away": "Cavigal Nice U19"
+   },
    {
     "date": "2026-11-29",
     "comp": "Championnat National U19 - Journée 13",
@@ -186,14 +194,6 @@
    }
   ],
   "fixtures": [
-   {
-    "date": "2026-12-05",
-    "comp": "Championnat National U19 - Journée 14",
-    "venue": "Centre de Performance AS Monaco",
-    "time": "14:30",
-    "home": "AS Monaco U19",
-    "away": "Cavigal Nice U19"
-   },
    {
     "date": "2026-12-12",
     "comp": "Coupe Gambardella - 1er Tour Fédéral",
@@ -486,8 +486,16 @@
  "u17": {
   "label": "U17",
   "url": "https://www.asmonaco.com/fr/academy/u17/resultats",
-  "competition": "Championnat National U17 - Journée 13",
+  "competition": "Championnat National U17 - Journée 14",
   "results": [
+   {
+    "date": "2026-12-05",
+    "comp": "Championnat National U17 - Journée 14",
+    "venue": "Stade André-Donati",
+    "time": "14:30",
+    "home": "OGC Nice U17",
+    "away": "AS Monaco U17"
+   },
    {
     "date": "2026-11-29",
     "comp": "Championnat National U17 - Journée 13",
@@ -648,14 +656,6 @@
    }
   ],
   "fixtures": [
-   {
-    "date": "2026-12-05",
-    "comp": "Championnat National U17 - Journée 14",
-    "venue": "Stade André-Donati",
-    "time": "14:30",
-    "home": "OGC Nice U17",
-    "away": "AS Monaco U17"
-   },
    {
     "date": "2026-12-19",
     "comp": "Championnat National U17 - Journée 15",
