@@ -10,7 +10,7 @@ const LS = { get: k => { try { return localStorage.getItem(k); } catch (e) { ret
 
 /* ---------- i18n ---------- */
 const I18N = {
-  en: {
+  en: { 'Plus': 'More', 'Dossiers': 'Features',
     'Accueil':'Home','Joueurs':'Players','Matchs':'Matches','Comparer':'Compare','Jeunes':'Academy','Classements':'Rankings',
     'Rechercher un joueur…':'Search a player…','Saison':'Season','Effectif':'Squad','Tous':'All','Gardiens':'Goalkeepers',
     'Défenseurs':'Defenders','Milieux':'Midfielders','Attaquants':'Forwards','Matchs joués':'Appearances','Minutes':'Minutes',
@@ -93,6 +93,29 @@ function header(active) {
   f.innerHTML = `Site perso non officiel, sans lien avec l'AS Monaco. Statistiques et photos : © AS Monaco (asmonaco.com), affichées par lien direct depuis leur site.
    Sources prévues : Understat (xG, positions de tirs, Ligue 1). Liens externes : FBref, Sofascore, WhoScored, Transfermarkt, ligue1.com, xgstat, The Analyst, FootyStats.`;
   document.body.append(f);
+  /* barre d'onglets fixe en bas (mobile) */
+  const I = {
+    home: '<path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/>',
+    players: '<circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.6-3.6 3.2-5.5 6.5-5.5s5.9 1.9 6.5 5.5"/><circle cx="17" cy="9" r="2.6"/><path d="M16 14.6c2.8-.2 5 1.3 5.5 4.4"/>',
+    matches: '<circle cx="12" cy="12" r="9"/><path d="M12 7l4 3-1.5 4.5h-5L8 10z"/><path d="M12 3v4M21 10.5l-5 -.5M17.5 19.5l-3-5M6.5 19.5l3-5M3 10.5l5-.5"/>',
+    youth: '<path d="M12 3l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.4 6.8 19.1l1-5.8L3.5 9.2l5.9-.9z"/>',
+    more: '<circle cx="5" cy="12" r="1.8"/><circle cx="12" cy="12" r="1.8"/><circle cx="19" cy="12" r="1.8"/>'
+  };
+  const tabs = [['index.html', 'Accueil', 'home'], ['joueurs.html', 'Joueurs', 'players'], ['matchs.html', 'Matchs', 'matches'], ['jeunes.html', 'Jeunes', 'youth']];
+  const moreLinks = [['classements.html', 'Classements'], ['comparer.html', 'Comparer'], ['dossiers.html', 'Dossiers']];
+  const inMore = moreLinks.some(([u]) => u === active);
+  const svg = k => `<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">${I[k]}</svg>`;
+  const bn = document.createElement('nav');
+  bn.className = 'bnav';
+  bn.innerHTML = tabs.map(([u, l, k]) => `<a href="${u}" class="${active === u || (u === 'joueurs.html' && active === 'joueur.html') || (u === 'matchs.html' && active === 'match.html') ? 'on' : ''}">${svg(k)}<span data-i="${l}">${l}</span></a>`).join('') +
+    `<button type="button" class="${inMore ? 'on' : ''}" id="bmore">${svg('more')}<span data-i="Plus">Plus</span></button>`;
+  const sh = document.createElement('div');
+  sh.className = 'bsheet';
+  sh.innerHTML = `<div class="bsheet-in"><input id="q2" placeholder="Rechercher un joueur…" autocomplete="off"><div id="sres2"></div>${moreLinks.map(([u, l]) => `<a href="${u}" class="${active === u ? 'on' : ''}" data-i="${l}">${l}</a>`).join('')}</div>`;
+  document.body.append(sh, bn);
+  $('#bmore').onclick = e => { e.stopPropagation(); sh.classList.toggle('open'); if (sh.classList.contains('open')) setTimeout(() => $('#q2').focus({ preventScroll: true }), 50); };
+  sh.onclick = e => { if (e.target === sh) sh.classList.remove('open'); };
+  $('#q2').oninput = () => { const v = $('#q2').value.trim().toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, ''); $('#sres2').innerHTML = v.length < 2 ? '' : D.players.filter(p => p.search.includes(v)).slice(0, 6).map(p => `<a href="${playerLink(p)}">${esc(p.name)} <span class="small">${groupName(p.group)}</span></a>`).join(''); };
   applyI18n();
 }
 const groupName = g => ({ pro: LANG === 'fr' ? 'Pros' : 'First team', u19: 'U19', u17: 'U17', elite: t('Groupe élite') }[g] || g);
