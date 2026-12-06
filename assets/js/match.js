@@ -29,7 +29,7 @@ $('#head').innerHTML = `<div class="stripe"></div><div class="lbl row between" s
       const xx = mine ? xs[k] : 105 - xs[k];
       const [px, py] = P(xx, mine ? yy : 68 - yy);
       x.beginPath(); x.arc(px, py, 24, 0, 7); x.fillStyle = mine ? '#d6142b' : '#fff'; x.fill(); x.lineWidth = 3; x.strokeStyle = mine ? '#fff' : '#14161a'; x.stroke();
-      x.fillStyle = mine ? '#fff' : '#14161a'; x.font = '800 19px Inter,Arial'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText(p.n, px, py + 1);
+      x.fillStyle = mine ? '#fff' : '#14161a'; x.font = '800 19px Inter,Arial'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText(p.n ?? '', px, py + 1);
       const name = p.name.replace(/^\w\.\s*/, '').replace(/^(.)(.*)$/, (a, b, c2) => b + c2.toLowerCase());
       x.font = '700 17px Inter,Arial'; const w = x.measureText(name).width + 14;
       x.fillStyle = 'rgba(0,0,0,.55)'; x.beginPath(); x.roundRect(px - w / 2, py + 30, w, 24, 6); x.fill(); x.fillStyle = '#fff'; x.fillText(name, px, py + 43);
@@ -55,7 +55,7 @@ $('#head').innerHTML = `<div class="stripe"></div><div class="lbl row between" s
 const ts = m.teamStats, keys = Object.keys(ts);
 $('#bars').innerHTML = keys.length ? `<div class="row between small" style="font-weight:700"><span>Monaco</span><span>${esc(m.opponent)}</span></div>` + keys.map(k => { const [a, b] = ts[k], tot = (a + b) || 1; const pct = k === 'Possession';
   return `<div class="b"><div class="lab">${esc(k)}</div><div class="l">${nf(a, pct ? 1 : 0)}${pct ? ' %' : ''}</div><div class="t"><i style="width:${100 * a / tot}%;background:#d6142b"></i><i style="width:${100 * b / tot}%;background:#9aa0a8"></i></div><div class="r">${nf(b, pct ? 1 : 0)}${pct ? ' %' : ''}</div></div>`; }).join('')
-  : '<div class="empty">Statistiques non publiées pour ce match.</div>';
+  : (m.detailSource === 'report' ? '<div class="empty">Le club n\'a pas publié de statistiques d\'équipe (possession, tirs…) pour ce match, seulement le compte rendu.</div>' : '<div class="empty">Statistiques non publiées pour ce match.</div>');
 
 /* timeline */
 const ico = { goal: '⚽', yellow: '', red: '', sub: '⇄', injury: '✚', other: '•' };
@@ -88,3 +88,4 @@ const parts = Object.entries(m.participation).map(([id, v]) => ({ p: PL[id], ...
 $('#mins').innerHTML = `<tr><th>Joueur</th><th>Poste</th><th>Statut</th><th class="r">Entrée</th><th class="r">Sortie</th><th class="r">Min</th><th class="r">Buts</th><th class="r">Note</th><th style="width:30%"></th></tr>` + parts.map(r => `<tr><td>${photoTag(r.p)} <a class="lnk" href="${playerLink(r.p)}">${esc(r.p.name)}</a></td><td><span class="pos-chip">${r.p.posCode}</span></td><td>${r.start ? 'Titulaire' : 'Remplaçant'}</td><td class="r">${r.in}'</td><td class="r">${r.out}'</td><td class="r"><b>${r.out - r.in}</b></td><td class="r">${r.goals || ''}</td><td class="r">${r.rating != null ? `<span class="note ${noteClass(r.rating)}">${nf(r.rating, 1)}</span>` : '–'}</td>
   <td><div class="pctbar" style="height:8px;position:relative"><i style="margin-left:${r.in / 0.95}%;width:${(r.out - r.in) / 0.95}%"></i></div></td></tr>`).join('');
 applyI18n();
+if (m.detailSource === 'report') $('#lsrc').innerHTML = `Onze de départ, buteurs, cartons et remplacements tirés du <a class="lnk" href="${esc(m.reportUrl)}" target="_blank" rel="noopener">compte rendu officiel du club ↗</a> (pas de page de match publiée). Placement gauche-droite selon l'ordre du compte rendu.`;

@@ -1,0 +1,6 @@
+# Comptes rendus officiels (asmonaco.com/en/news/...) utilisés quand le club n'a pas publié de page de match.
+# Une adresse par ligne. Le script parcourt aussi tout seul les 20 dernières actualités du club.
+https://www.asmonaco.com/en/news/as-monaco-come-from-behind-to-beat-lyon-and-close-in-on-the-top-three
+https://www.asmonaco.com/en/news/short-on-finishing-touch-as-monaco-fight-back-to-snatch-a-draw-against-auxerre
+https://www.asmonaco.com/en/news/caught-out-by-a-more-adventurous-paris-fc-as-monaco-suffer-defeat
+https://www.asmonaco.com/en/news/dominant-in-the-second-half-as-monaco-held-by-clinical-lille

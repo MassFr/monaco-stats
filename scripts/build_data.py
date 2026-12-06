@@ -105,6 +105,8 @@ def main():
 
     # matches: results cards + detailed pages
     detailed = {m["id"]: m for m in raw["matches"]}
+    rf = os.path.join(DATA, "reports.json")
+    REPORTS = json.load(open(rf, encoding="utf-8")) if os.path.exists(rf) else {}
     by_href = {}
     for m in raw["matches"]:
         by_href[m["url"].replace("https://www.asmonaco.com", "")] = m
@@ -120,6 +122,11 @@ def main():
             if abs((_d.fromisoformat(dm["date"]) - _d.fromisoformat(c["date"])).days) > 3:
                 print(f"  page de match périmée ignorée : {card.get('href')} (page du {dm['date']}, match du {c['date']})")
                 dm, stale = {"id": dm.get("id")}, True
+        rep = REPORTS.get(c.get("date") or "")
+        if rep and (stale or not dm.get("lineups")):
+            dm = {**rep, "id": dm.get("id") or rep.get("id")}
+            stale = False
+            print(f"  fiche du compte rendu officiel utilisée : {c['date']} {c['home']} - {c['away']}")
         mid = dm.get("id") or f"{c['date']}-{'-'.join(norm(c['home'] + ' ' + c['away']))}"
         home, away = c["home"], c["away"]
         mh = is_monaco(home)
@@ -131,8 +138,8 @@ def main():
              "monacoHome": mh, "opponent": nice_team(away if mh else home), "gf": gf, "ga": ga,
              "result": "V" if gf > ga else "N" if gf == ga else "D", "url": dm.get("url"),
              "teamStats": dm.get("teamStats", {}), "events": dm.get("events", []), "lineup": [], "lineupOpp": [],
-             "scorers": [], "scorersOpp": [], "noDetails": stale or not dm.get("lineups")}
-        if stale: m["id"] = f"{c['date']}-{m['id']}"
+             "scorers": [], "scorersOpp": [], "noDetails": stale or not dm.get("lineups"), "detailSource": dm.get("source", "match") if dm.get("lineups") else None, "reportUrl": dm.get("url") if dm.get("source") == "report" else None}
+        if stale or (m["detailSource"] == "report" and dm.get("id") in [x["id"] for x in raw["matches"] if x.get("date") != c["date"]]): m["id"] = f"{c['date']}-{m['id']}"
         # orient team stats to [monaco, opp]
         if not mh: m["teamStats"] = {k: v[::-1] for k, v in m["teamStats"].items()}
         for lu in dm.get("lineups", []):
@@ -146,6 +153,7 @@ def main():
         for x in m["lineup"]:
             p = find(x["full"]) or find(x["name"])
             x["id"] = p["id"] if p else None
+            if p and x.get("n") is None: x["n"] = p.get("number")
             if p: part[p["id"]] = {"in": 0, "out": end, "start": True, "goals": 0, "yellow": 0, "red": 0}
         for e in m["events"]:
             if e["opponent"]: continue

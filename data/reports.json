@@ -1,0 +1,1123 @@
+{
+ "2026-11-29": {
+  "date": "2026-11-29",
+  "url": "https://www.asmonaco.com/en/news/as-monaco-come-from-behind-to-beat-lyon-and-close-in-on-the-top-three",
+  "source": "report",
+  "home": "Olympique Lyonnais",
+  "away": "AS Monaco",
+  "homeGoals": 1,
+  "awayGoals": 3,
+  "homeScorers": [
+   {
+    "min": "15",
+    "name": "Nakamura"
+   }
+  ],
+  "awayScorers": [
+   {
+    "min": "23",
+    "name": "Abline"
+   },
+   {
+    "min": "71",
+    "name": "Vanderson"
+   },
+   {
+    "min": "100",
+    "name": "Balogun"
+   }
+  ],
+  "teamStats": {},
+  "events": [
+   {
+    "min": "15",
+    "type": "goal",
+    "text": "But de Nakamura",
+    "opponent": true
+   },
+   {
+    "min": "23",
+    "type": "goal",
+    "text": "But de Abline",
+    "opponent": false
+   },
+   {
+    "min": "33",
+    "type": "yellow",
+    "text": "Carton jaune pour Vanderson",
+    "opponent": false
+   },
+   {
+    "min": "58",
+    "type": "yellow",
+    "text": "Carton jaune pour Dier",
+    "opponent": false
+   },
+   {
+    "min": "64",
+    "type": "yellow",
+    "text": "Carton jaune pour Nuamah",
+    "opponent": true
+   },
+   {
+    "min": "71",
+    "type": "goal",
+    "text": "But de Vanderson",
+    "opponent": false
+   },
+   {
+    "min": "73",
+    "type": "sub",
+    "text": "Remplacement de Merah par Gomes Rodriguez",
+    "opponent": true
+   },
+   {
+    "min": "73",
+    "type": "sub",
+    "text": "Remplacement de Nuamah par Boudache",
+    "opponent": true
+   },
+   {
+    "min": "77",
+    "type": "sub",
+    "text": "Remplacement de Mawissa par Nazinho",
+    "opponent": false
+   },
+   {
+    "min": "78",
+    "type": "sub",
+    "text": "Remplacement de Kluivert Bacher par Tagliafico",
+    "opponent": true
+   },
+   {
+    "min": "81",
+    "type": "sub",
+    "text": "Remplacement de Abline par Diop",
+    "opponent": false
+   },
+   {
+    "min": "85",
+    "type": "sub",
+    "text": "Remplacement de Minamino par Soubeir",
+    "opponent": false
+   },
+   {
+    "min": "100",
+    "type": "goal",
+    "text": "But de Balogun",
+    "opponent": false
+   }
+  ],
+  "lineups": [
+   {
+    "opponent": false,
+    "players": [
+     {
+      "n": null,
+      "full": "Hradecký",
+      "name": "Hradecký",
+      "pos": "Gardien",
+      "posCode": "G"
+     },
+     {
+      "n": null,
+      "full": "Teze",
+      "name": "Teze",
+      "pos": "Défenseur",
+      "posCode": "D"
+     },
+     {
+      "n": null,
+      "full": "Dier",
+      "name": "Dier",
+      "pos": "Défenseur",
+      "posCode": "D"
+     },
+     {
+      "n": null,
+      "full": "Sané",
+      "name": "Sané",
+      "pos": "Défenseur",
+      "posCode": "D"
+     },
+     {
+      "n": null,
+      "full": "Mawissa",
+      "name": "Mawissa",
+      "pos": "Milieu",
+      "posCode": "M"
+     },
+     {
+      "n": null,
+      "full": "Camara",
+      "name": "Camara",
+      "pos": "Milieu",
+      "posCode": "M"
+     },
+     {
+      "n": null,
+      "full": "Zakaria",
+      "name": "Zakaria",
+      "pos": "Milieu",
+      "posCode": "M"
+     },
+     {
+      "n": null,
+      "full": "Vanderson",
+      "name": "Vanderson",
+      "pos": "Milieu",
+      "posCode": "M"
+     },
+     {
+      "n": null,
+      "full": "Minamino",
+      "name": "Minamino",
+      "pos": "Attaquant",
+      "posCode": "A"
+     },
+     {
+      "n": null,
+      "full": "Abline",
+      "name": "Abline",
+      "pos": "Attaquant",
+      "posCode": "A"
+     },
+     {
+      "n": null,
+      "full": "Balogun",
+      "name": "Balogun",
+      "pos": "Attaquant",
+      "posCode": "A"
+     }
+    ]
+   },
+   {
+    "opponent": true,
+    "players": [
+     {
+      "n": null,
+      "full": "Greif",
+      "name": "Greif",
+      "pos": "Gardien",
+      "posCode": "G"
+     },
+     {
+      "n": null,
+      "full": "Niakhaté",
+      "name": "Niakhaté",
+      "pos": "Défenseur",
+      "posCode": "D"
+     },
+     {
+      "n": null,
+      "full": "Kluivert Bacher",
+      "name": "Kluivert Bacher",
+      "pos": "Défenseur",
+      "posCode": "D"
+     },
+     {
+      "n": null,
+      "full": "Abner",
+      "name": "Abner",
+      "pos": "Milieu",
+      "posCode": "M"
+     },
+     {
+      "n": null,
+      "full": "Tolisso",
+      "name": "Tolisso",
+      "pos": "Milieu",
+      "posCode": "M"
+     },
+     {
+      "n": null,
+      "full": "Tessmann",
+      "name": "Tessmann",
+      "pos": "Milieu",
+      "posCode": "M"
+     },
+     {
+      "n": null,
+      "full": "Athekame",
+      "name": "Athekame",
+      "pos": "Milieu",
+      "posCode": "M"
+     },
+     {
+      "n": null,
+      "full": "Nakamura",
+      "name": "Nakamura",
+      "pos": "Attaquant",
+      "posCode": "A"
+     },
+     {
+      "n": null,
+      "full": "Merah",
+      "name": "Merah",
+      "pos": "Attaquant",
+      "posCode": "A"
+     },
+     {
+      "n": null,
+      "full": "Nuamah",
+      "name": "Nuamah",
+      "pos": "Attaquant",
+      "posCode": "A"
+     }
+    ]
+   }
+  ],
+  "halfTime": "1-1"
+ },
+ "2026-11-21": {
+  "date": "2026-11-21",
+  "url": "https://www.asmonaco.com/en/news/short-on-finishing-touch-as-monaco-fight-back-to-snatch-a-draw-against-auxerre",
+  "source": "report",
+  "home": "AS Monaco",
+  "away": "AJ Auxerre",
+  "homeGoals": 1,
+  "awayGoals": 1,
+  "homeScorers": [
+   {
+    "min": "83",
+    "name": "Diop"
+   }
+  ],
+  "awayScorers": [
+   {
+    "min": "29",
+    "name": "Faivre"
+   }
+  ],
+  "teamStats": {},
+  "events": [
+   {
+    "min": "29",
+    "type": "goal",
+    "text": "But de Faivre",
+    "opponent": true
+   },
+   {
+    "min": "59",
+    "type": "sub",
+    "text": "Remplacement de Minamino par Balogun",
+    "opponent": false
+   },
+   {
+    "min": "69",
+    "type": "sub",
+    "text": "Remplacement de Nazinho par Detourbet",
+    "opponent": false
+   },
+   {
+    "min": "69",
+    "type": "sub",
+    "text": "Remplacement de Zakaria par Diop",
+    "opponent": false
+   },
+   {
+    "min": "72",
+    "type": "sub",
+    "text": "Remplacement de Siwe par Makosso",
+    "opponent": true
+   },
+   {
+    "min": "72",
+    "type": "sub",
+    "text": "Remplacement de Labeau-Lascary par Danois",
+    "opponent": true
+   },
+   {
+    "min": "76",
+    "type": "sub",
+    "text": "Remplacement de Senaya par Sy",
+    "opponent": true
+   },
+   {
+    "min": "80",
+    "type": "sub",
+    "text": "Remplacement de Abline par Belmokhtar",
+    "opponent": false
+   },
+   {
+    "min": "81",
+    "type": "sub",
+    "text": "Remplacement de Ekwah par Piedfort",
+    "opponent": true
+   },
+   {
+    "min": "83",
+    "type": "goal",
+    "text": "But de Diop",
+    "opponent": false
+   },
+   {
+    "min": "90+5",
+    "type": "yellow",
+    "text": "Carton jaune pour Nardi",
+    "opponent": true
+   }
+  ],
+  "lineups": [
+   {
+    "opponent": false,
+    "players": [
+     {
+      "n": null,
+      "full": "Hrádecký",
+      "name": "Hrádecký",
+      "pos": "Gardien",
+      "posCode": "G"
+     },
+     {
+      "n": null,
+      "full": "Teze",
+      "name": "Teze",
+      "pos": "Défenseur",
+      "posCode": "D"
+     },
+     {
+      "n": null,
+      "full": "Dier",
+      "name": "Dier",
+      "pos": "Défenseur",
+      "posCode": "D"
+     },
+     {
+      "n": null,
+      "full": "Sané",
+      "name": "Sané",
+      "pos": "Défenseur",
+      "posCode": "D"
+     },
+     {
+      "n": null,
+      "full": "Nazinho",
+      "name": "Nazinho",
+      "pos": "Milieu",
+      "posCode": "M"
+     },
+     {
+      "n": null,
+      "full": "Camara",
+      "name": "Camara",
+      "pos": "Milieu",
+      "posCode": "M"
+     },
+     {
+      "n": null,
+      "full": "Zakaria",
+      "name": "Zakaria",
+      "pos": "Milieu",
+      "posCode": "M"
+     },
+     {
+      "n": null,
+      "full": "Vanderson",
+      "name": "Vanderson",
+      "pos": "Milieu",
+      "posCode": "M"
+     },
+     {
+      "n": null,
+      "full": "Brunner",
+      "name": "Brunner",
+      "pos": "Attaquant",
+      "posCode": "A"
+     },
+     {
+      "n": null,
+      "full": "Abline",
+      "name": "Abline",
+      "pos": "Attaquant",
+      "posCode": "A"
+     },
+     {
+      "n": null,
+      "full": "Minamino",
+      "name": "Minamino",
+      "pos": "Attaquant",
+      "posCode": "A"
+     }
+    ]
+   },
+   {
+    "opponent": true,
+    "players": [
+     {
+      "n": null,
+      "full": "Nardi",
+      "name": "Nardi",
+      "pos": "Gardien",
+      "posCode": "G"
+     },
+     {
+      "n": null,
+      "full": "Siwe",
+      "name": "Siwe",
+      "pos": "Défenseur",
+      "posCode": "D"
+     },
+     {
+      "n": null,
+      "full": "Diomandé",
+      "name": "Diomandé",
+      "pos": "Défenseur",
+      "posCode": "D"
+     },
+     {
+      "n": null,
+      "full": "Tuanzebe",
+      "name": "Tuanzebe",
+      "pos": "Défenseur",
+      "posCode": "D"
+     },
+     {
+      "n": null,
+      "full": "Oppegard",
+      "name": "Oppegard",
+      "pos": "Milieu",
+      "posCode": "M"
+     },
+     {
+      "n": null,
+      "full": "Ekwah",
+      "name": "Ekwah",
+      "pos": "Milieu",
+      "posCode": "M"
+     },
+     {
+      "n": null,
+      "full": "Ahamada",
+      "name": "Ahamada",
+      "pos": "Milieu",
+      "posCode": "M"
+     },
+     {
+      "n": null,
+      "full": "Senaya",
+      "name": "Senaya",
+      "pos": "Milieu",
+      "posCode": "M"
+     },
+     {
+      "n": null,
+      "full": "Labeau-Lascary",
+      "name": "Labeau-Lascary",
+      "pos": "Attaquant",
+      "posCode": "A"
+     },
+     {
+      "n": null,
+      "full": "Archer",
+      "name": "Archer",
+      "pos": "Attaquant",
+      "posCode": "A"
+     },
+     {
+      "n": null,
+      "full": "Faivre",
+      "name": "Faivre",
+      "pos": "Attaquant",
+      "posCode": "A"
+     }
+    ]
+   }
+  ],
+  "halfTime": "0-1"
+ },
+ "2026-11-01": {
+  "date": "2026-11-01",
+  "url": "https://www.asmonaco.com/en/news/caught-out-by-a-more-adventurous-paris-fc-as-monaco-suffer-defeat",
+  "source": "report",
+  "home": "Paris FC",
+  "away": "AS Monaco",
+  "homeGoals": 3,
+  "awayGoals": 1,
+  "homeScorers": [
+   {
+    "min": "38",
+    "name": "Sinayoko"
+   },
+   {
+    "min": "44",
+    "name": "Sinayoko"
+   },
+   {
+    "min": "74",
+    "name": "Pagis"
+   }
+  ],
+  "awayScorers": [
+   {
+    "min": "66",
+    "name": "Balogun"
+   }
+  ],
+  "teamStats": {},
+  "events": [
+   {
+    "min": "38",
+    "type": "goal",
+    "text": "But de Sinayoko",
+    "opponent": true
+   },
+   {
+    "min": "44",
+    "type": "goal",
+    "text": "But de Sinayoko",
+    "opponent": true
+   },
+   {
+    "min": "46",
+    "type": "sub",
+    "text": "Remplacement de Diop par Mawissa",
+    "opponent": false
+   },
+   {
+    "min": "46",
+    "type": "sub",
+    "text": "Remplacement de Brunner par Balogun",
+    "opponent": false
+   },
+   {
+    "min": "46",
+    "type": "sub",
+    "text": "Remplacement de Chergui par Mbow",
+    "opponent": true
+   },
+   {
+    "min": "55",
+    "type": "sub",
+    "text": "Remplacement de Zakaria par Minamino",
+    "opponent": false
+   },
+   {
+    "min": "64",
+    "type": "sub",
+    "text": "Remplacement de Nazinho par Detourbet",
+    "opponent": false
+   },
+   {
+    "min": "66",
+    "type": "goal",
+    "text": "But de Balogun",
+    "opponent": false
+   },
+   {
+    "min": "67",
+    "type": "yellow",
+    "text": "Carton jaune pour Vanderson",
+    "opponent": false
+   },
+   {
+    "min": "73",
+    "type": "sub",
+    "text": "Remplacement de Simon par Matondo",
+    "opponent": true
+   },
+   {
+    "min": "73",
+    "type": "sub",
+    "text": "Remplacement de Kebbal par Zabi",
+    "opponent": true
+   },
+   {
+    "min": "74",
+    "type": "goal",
+    "text": "But de Pagis",
+    "opponent": true
+   },
+   {
+    "min": "75",
+    "type": "sub",
+    "text": "Remplacement de Sané par Teze",
+    "opponent": false
+   },
+   {
+    "min": "79",
+    "type": "sub",
+    "text": "Remplacement de Sinayoko par Sissoko",
+    "opponent": true
+   },
+   {
+    "min": "85",
+    "type": "yellow",
+    "text": "Carton jaune pour Traoré",
+    "opponent": true
+   },
+   {
+    "min": "88",
+    "type": "yellow",
+    "text": "Carton jaune pour Pagis",
+    "opponent": true
+   },
+   {
+    "min": "88",
+    "type": "yellow",
+    "text": "Carton jaune pour Camara",
+    "opponent": false
+   },
+   {
+    "min": "89",
+    "type": "sub",
+    "text": "Remplacement de Traoré par Mbemba",
+    "opponent": true
+   }
+  ],
+  "lineups": [
+   {
+    "opponent": false,
+    "players": [
+     {
+      "n": null,
+      "full": "Hrádecký",
+      "name": "Hrádecký",
+      "pos": "Gardien",
+      "posCode": "G"
+     },
+     {
+      "n": null,
+      "full": "Nazinho",
+      "name": "Nazinho",
+      "pos": "Défenseur",
+      "posCode": "D"
+     },
+     {
+      "n": null,
+      "full": "Dier",
+      "name": "Dier",
+      "pos": "Défenseur",
+      "posCode": "D"
+     },
+     {
+      "n": null,
+      "full": "Sané",
+      "name": "Sané",
+      "pos": "Défenseur",
+      "posCode": "D"
+     },
+     {
+      "n": null,
+      "full": "Vanderson",
+      "name": "Vanderson",
+      "pos": "Défenseur",
+      "posCode": "D"
+     },
+     {
+      "n": null,
+      "full": "Golovin",
+      "name": "Golovin",
+      "pos": "Milieu",
+      "posCode": "M"
+     },
+     {
+      "n": null,
+      "full": "Camara",
+      "name": "Camara",
+      "pos": "Milieu",
+      "posCode": "M"
+     },
+     {
+      "n": null,
+      "full": "Zakaria",
+      "name": "Zakaria",
+      "pos": "Milieu",
+      "posCode": "M"
+     },
+     {
+      "n": null,
+      "full": "Diop",
+      "name": "Diop",
+      "pos": "Milieu",
+      "posCode": "M"
+     },
+     {
+      "n": null,
+      "full": "Brunner",
+      "name": "Brunner",
+      "pos": "Attaquant",
+      "posCode": "A"
+     },
+     {
+      "n": null,
+      "full": "Abline",
+      "name": "Abline",
+      "pos": "Attaquant",
+      "posCode": "A"
+     }
+    ]
+   },
+   {
+    "opponent": true,
+    "players": [
+     {
+      "n": null,
+      "full": "Trapp",
+      "name": "Trapp",
+      "pos": "Gardien",
+      "posCode": "G"
+     },
+     {
+      "n": null,
+      "full": "Otavio",
+      "name": "Otavio",
+      "pos": "Défenseur",
+      "posCode": "D"
+     },
+     {
+      "n": null,
+      "full": "Chergui",
+      "name": "Chergui",
+      "pos": "Défenseur",
+      "posCode": "D"
+     },
+     {
+      "n": null,
+      "full": "Coppola",
+      "name": "Coppola",
+      "pos": "Défenseur",
+      "posCode": "D"
+     },
+     {
+      "n": null,
+      "full": "Traoré",
+      "name": "Traoré",
+      "pos": "Défenseur",
+      "posCode": "D"
+     },
+     {
+      "n": null,
+      "full": "Lopez",
+      "name": "Lopez",
+      "pos": "Milieu",
+      "posCode": "M"
+     },
+     {
+      "n": null,
+      "full": "Lees-Melou",
+      "name": "Lees-Melou",
+      "pos": "Milieu",
+      "posCode": "M"
+     },
+     {
+      "n": null,
+      "full": "Simon",
+      "name": "Simon",
+      "pos": "Attaquant",
+      "posCode": "A"
+     },
+     {
+      "n": null,
+      "full": "Pagis",
+      "name": "Pagis",
+      "pos": "Attaquant",
+      "posCode": "A"
+     },
+     {
+      "n": null,
+      "full": "Kebbal",
+      "name": "Kebbal",
+      "pos": "Attaquant",
+      "posCode": "A"
+     },
+     {
+      "n": null,
+      "full": "Sinayoko",
+      "name": "Sinayoko",
+      "pos": "Attaquant",
+      "posCode": "A"
+     }
+    ]
+   }
+  ],
+  "halfTime": "2-0"
+ },
+ "2026-10-25": {
+  "date": "2026-10-25",
+  "url": "https://www.asmonaco.com/en/news/dominant-in-the-second-half-as-monaco-held-by-clinical-lille",
+  "source": "report",
+  "home": "AS Monaco",
+  "away": "Lille",
+  "homeGoals": 1,
+  "awayGoals": 1,
+  "homeScorers": [
+   {
+    "min": "74",
+    "name": "Diop"
+   }
+  ],
+  "awayScorers": [
+   {
+    "min": "24",
+    "name": "Mbappé"
+   }
+  ],
+  "teamStats": {},
+  "events": [
+   {
+    "min": "24",
+    "type": "goal",
+    "text": "But de Mbappé",
+    "opponent": true
+   },
+   {
+    "min": "32",
+    "type": "yellow",
+    "text": "Carton jaune pour Coulibaly",
+    "opponent": false
+   },
+   {
+    "min": "34",
+    "type": "yellow",
+    "text": "Carton jaune pour Haraldsson",
+    "opponent": true
+   },
+   {
+    "min": "46",
+    "type": "sub",
+    "text": "Remplacement de Zakaria par Diop",
+    "opponent": false
+   },
+   {
+    "min": "46",
+    "type": "sub",
+    "text": "Remplacement de Coulibaly par Abline",
+    "opponent": false
+   },
+   {
+    "min": "56",
+    "type": "yellow",
+    "text": "Carton jaune pour Detourbet",
+    "opponent": false
+   },
+   {
+    "min": "63",
+    "type": "sub",
+    "text": "Remplacement de Diaoune par Cossier",
+    "opponent": true
+   },
+   {
+    "min": "66",
+    "type": "yellow",
+    "text": "Carton jaune pour Perraud",
+    "opponent": true
+   },
+   {
+    "min": "66",
+    "type": "red",
+    "text": "Carton rouge pour Kouassi",
+    "opponent": true
+   },
+   {
+    "min": "68",
+    "type": "sub",
+    "text": "Remplacement de Mbappé par Goffi",
+    "opponent": true
+   },
+   {
+    "min": "74",
+    "type": "goal",
+    "text": "But de Diop",
+    "opponent": false
+   },
+   {
+    "min": "79",
+    "type": "sub",
+    "text": "Remplacement de Bentaleb par Kjaergaard",
+    "opponent": true
+   },
+   {
+    "min": "79",
+    "type": "sub",
+    "text": "Remplacement de Haraldsson par Yondjo",
+    "opponent": true
+   },
+   {
+    "min": "90",
+    "type": "sub",
+    "text": "Remplacement de Fati par Detourbet, 15', Balogun",
+    "opponent": false
+   },
+   {
+    "min": "91",
+    "type": "yellow",
+    "text": "Carton jaune pour Vanderson",
+    "opponent": false
+   },
+   {
+    "min": "92",
+    "type": "yellow",
+    "text": "Carton jaune pour Goffi",
+    "opponent": true
+   }
+  ],
+  "lineups": [
+   {
+    "opponent": false,
+    "players": [
+     {
+      "n": null,
+      "full": "Hrádecký",
+      "name": "Hrádecký",
+      "pos": "Gardien",
+      "posCode": "G"
+     },
+     {
+      "n": null,
+      "full": "Nazinho",
+      "name": "Nazinho",
+      "pos": "Défenseur",
+      "posCode": "D"
+     },
+     {
+      "n": null,
+      "full": "Teze",
+      "name": "Teze",
+      "pos": "Défenseur",
+      "posCode": "D"
+     },
+     {
+      "n": null,
+      "full": "Sané",
+      "name": "Sané",
+      "pos": "Défenseur",
+      "posCode": "D"
+     },
+     {
+      "n": null,
+      "full": "Vanderson",
+      "name": "Vanderson",
+      "pos": "Défenseur",
+      "posCode": "D"
+     },
+     {
+      "n": null,
+      "full": "Zakaria",
+      "name": "Zakaria",
+      "pos": "Milieu",
+      "posCode": "M"
+     },
+     {
+      "n": null,
+      "full": "Camara",
+      "name": "Camara",
+      "pos": "Milieu",
+      "posCode": "M"
+     },
+     {
+      "n": null,
+      "full": "Fati",
+      "name": "Fati",
+      "pos": "Attaquant",
+      "posCode": "A"
+     },
+     {
+      "n": null,
+      "full": "Golovin",
+      "name": "Golovin",
+      "pos": "Attaquant",
+      "posCode": "A"
+     },
+     {
+      "n": null,
+      "full": "Coulibaly",
+      "name": "Coulibaly",
+      "pos": "Attaquant",
+      "posCode": "A"
+     },
+     {
+      "n": null,
+      "full": "Brunner",
+      "name": "Brunner",
+      "pos": "Attaquant",
+      "posCode": "A"
+     }
+    ]
+   },
+   {
+    "opponent": true,
+    "players": [
+     {
+      "n": null,
+      "full": "Özer",
+      "name": "Özer",
+      "pos": "Gardien",
+      "posCode": "G"
+     },
+     {
+      "n": null,
+      "full": "Perraud",
+      "name": "Perraud",
+      "pos": "Défenseur",
+      "posCode": "D"
+     },
+     {
+      "n": null,
+      "full": "Aleksandro",
+      "name": "Aleksandro",
+      "pos": "Défenseur",
+      "posCode": "D"
+     },
+     {
+      "n": null,
+      "full": "Ngoy",
+      "name": "Ngoy",
+      "pos": "Défenseur",
+      "posCode": "D"
+     },
+     {
+      "n": null,
+      "full": "Nianzou",
+      "name": "Nianzou",
+      "pos": "Défenseur",
+      "posCode": "D"
+     },
+     {
+      "n": null,
+      "full": "Mukau",
+      "name": "Mukau",
+      "pos": "Milieu",
+      "posCode": "M"
+     },
+     {
+      "n": null,
+      "full": "Bentaleb",
+      "name": "Bentaleb",
+      "pos": "Milieu",
+      "posCode": "M"
+     },
+     {
+      "n": null,
+      "full": "André",
+      "name": "André",
+      "pos": "Milieu",
+      "posCode": "M"
+     },
+     {
+      "n": null,
+      "full": "Diaoune",
+      "name": "Diaoune",
+      "pos": "Attaquant",
+      "posCode": "A"
+     },
+     {
+      "n": null,
+      "full": "Haraldsson",
+      "name": "Haraldsson",
+      "pos": "Attaquant",
+      "posCode": "A"
+     },
+     {
+      "n": null,
+      "full": "Mbappé",
+      "name": "Mbappé",
+      "pos": "Attaquant",
+      "posCode": "A"
+     }
+    ]
+   }
+  ],
+  "halfTime": "0-1"
+ }
+}
