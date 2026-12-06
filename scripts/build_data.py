@@ -107,6 +107,8 @@ def main():
     detailed = {m["id"]: m for m in raw["matches"]}
     rf = os.path.join(DATA, "reports.json")
     REPORTS = json.load(open(rf, encoding="utf-8")) if os.path.exists(rf) else {}
+    mf = os.path.join(DATA, "stats-manuelles.json")
+    MANUAL = {k: v for k, v in json.load(open(mf, encoding="utf-8")).items() if not k.startswith("_")} if os.path.exists(mf) else {}
     by_href = {}
     for m in raw["matches"]:
         by_href[m["url"].replace("https://www.asmonaco.com", "")] = m
@@ -142,6 +144,11 @@ def main():
         if stale or (m["detailSource"] == "report" and dm.get("id") in [x["id"] for x in raw["matches"] if x.get("date") != c["date"]]): m["id"] = f"{c['date']}-{m['id']}"
         # orient team stats to [monaco, opp]
         if not mh: m["teamStats"] = {k: v[::-1] for k, v in m["teamStats"].items()}
+        man = MANUAL.get(c.get("date") or "")
+        if man and not m["teamStats"]:
+            m["teamStats"] = man["stats"]  # déjà orienté [monaco, adversaire]
+            m["statsSources"] = man["sources"]; m["statsNote"] = man.get("ecarts", "")
+            print(f"  stats d'équipe recoupées (saisie manuelle) : {c['date']}")
         for lu in dm.get("lineups", []):
             ours = lu["opponent"] is False if lu["opponent"] is not None else any(find(x["full"]) for x in lu["players"][:3])
             (m["lineup"] if ours else m["lineupOpp"]).extend(lu["players"])

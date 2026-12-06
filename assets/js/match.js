@@ -53,8 +53,9 @@ $('#head').innerHTML = `<div class="stripe"></div><div class="lbl row between" s
 
 /* team stats */
 const ts = m.teamStats, keys = Object.keys(ts);
-$('#bars').innerHTML = keys.length ? `<div class="row between small" style="font-weight:700"><span>Monaco</span><span>${esc(m.opponent)}</span></div>` + keys.map(k => { const [a, b] = ts[k], tot = (a + b) || 1; const pct = k === 'Possession';
-  return `<div class="b"><div class="lab">${esc(k)}</div><div class="l">${nf(a, pct ? 1 : 0)}${pct ? ' %' : ''}</div><div class="t"><i style="width:${100 * a / tot}%;background:#d6142b"></i><i style="width:${100 * b / tot}%;background:#9aa0a8"></i></div><div class="r">${nf(b, pct ? 1 : 0)}${pct ? ' %' : ''}</div></div>`; }).join('')
+$('#bars').innerHTML = keys.length ? `<div class="row between small" style="font-weight:700"><span>Monaco</span><span>${esc(m.opponent)}</span></div>` + keys.map(k => { const [a, b] = ts[k], tot = (a + b) || 1; const pct = k === 'Possession', dec = k === 'xG' ? 2 : (pct && (a % 1 || b % 1)) ? 1 : 0;
+  return `<div class="b"><div class="lab">${esc(k)}</div><div class="l">${nf(a, dec)}${pct ? ' %' : ''}</div><div class="t"><i style="width:${100 * a / tot}%;background:#d6142b"></i><i style="width:${100 * b / tot}%;background:#9aa0a8"></i></div><div class="r">${nf(b, dec)}${pct ? ' %' : ''}</div></div>`; }).join('')
+  + (m.statsSources ? `<p class="d" style="margin-top:12px">Le club n'a pas publié ces chiffres : ils sont recoupés entre ${m.statsSources.map(([n, u]) => `<a class="lnk" href="${esc(u)}" target="_blank" rel="noopener">${esc(n)} ↗</a>`).join(' et ')}.${m.statsNote ? ' ' + esc(m.statsNote) : ''}</p>` : '')
   : (m.detailSource === 'report' ? '<div class="empty">Le club n\'a pas publié de statistiques d\'équipe (possession, tirs…) pour ce match, seulement le compte rendu.</div>' : '<div class="empty">Statistiques non publiées pour ce match.</div>');
 
 /* timeline */
