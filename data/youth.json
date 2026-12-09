@@ -955,6 +955,16 @@
   "competition": "Premier League International Cup - Journée 3",
   "results": [
    {
+    "date": "2026-12-09",
+    "comp": "Amical",
+    "venue": "Centre de Performance AS Monaco",
+    "time": "16:00",
+    "home": "AS MONACO",
+    "hg": 4,
+    "away": "FC Lucerne",
+    "ag": 0
+   },
+   {
     "date": "2026-12-03",
     "comp": "Premier League International Cup - Journée 3",
     "venue": "Heritage Park",
@@ -1137,14 +1147,6 @@
    }
   ],
   "fixtures": [
-   {
-    "date": "2026-12-09",
-    "comp": "Amical",
-    "venue": "Centre de Performance AS Monaco",
-    "time": "16:00",
-    "home": "AS MONACO",
-    "away": "FC Lucerne"
-   },
    {
     "date": "2026-12-16",
     "comp": "Challenge Espoirs",

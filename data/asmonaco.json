@@ -1,6 +1,6 @@
 {
  "source": "asmonaco.com",
- "fetchedAt": "2026-12-08T17:00:19Z",
+ "fetchedAt": "2026-12-09T19:16:23Z",
  "squads": {
   "pro": [
    "lukas-hradecky",
@@ -6262,7 +6262,7 @@
    "posCode": "G",
    "number": null,
    "nationality": "",
-   "age": 16,
+   "age": 17,
    "photo": "https://www.asmonaco.com/media/2026/08/gregory_campanelli_u19.png",
    "homegrown": false,
    "facts": {
@@ -13995,11 +13995,11 @@
     "jeu. 10 décembre 2026",
     "UEFA Conference League - Journée 5",
     "American Express Stadium",
-    "02",
+    "01",
     "J",
-    "02",
+    "00",
     "H",
-    "51",
+    "35",
     "Min",
     "21:00",
     "Brighton & Hove Albion FC",
@@ -14011,7 +14011,7 @@
    ]
   },
   {
-   "href": null,
+   "href": "/fr/pros/calendrier/stade-rennais-fc-as-monaco",
    "tokens": [
     "class=\"matchPresCard\"",
     "data-competition=\"L1\"",
@@ -14027,6 +14027,7 @@
     "...",
     "AS MONACO",
     "...",
+    "Avant-match",
     "<div"
    ]
   },
