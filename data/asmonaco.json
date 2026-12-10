@@ -1,6 +1,6 @@
 {
  "source": "asmonaco.com",
- "fetchedAt": "2026-12-09T19:16:23Z",
+ "fetchedAt": "2026-12-10T21:11:39Z",
  "squads": {
   "pro": [
    "lukas-hradecky",
@@ -7864,6 +7864,217 @@
  ],
  "matches": [
   {
+   "id": "brighton-hove-albion-fc-as-monaco",
+   "url": "https://www.asmonaco.com/fr/pros/calendrier/brighton-hove-albion-fc-as-monaco",
+   "title": "Brighton & Hove Albion FC / AS MONACO - UEFA Conference League - Journée 5 - 10/12/2026",
+   "home": "Brighton & Hove Albion FC",
+   "away": "AS MONACO",
+   "competition": "UEFA Conference League",
+   "round": "Journée 5",
+   "date": "2026-12-10",
+   "homeGoals": 2,
+   "awayGoals": 0,
+   "venue": "American Express Stadium",
+   "homeScorers": [
+    {
+     "min": "6",
+     "name": "I. Osman"
+    },
+    {
+     "min": "54",
+     "name": "Y. Ayari"
+    }
+   ],
+   "awayScorers": [],
+   "teamStats": {},
+   "lineups": [
+    {
+     "opponent": true,
+     "players": [
+      {
+       "n": 1,
+       "full": "Bart Verbruggen",
+       "name": "B. Verbruggen",
+       "pos": "Gardien",
+       "posCode": "G"
+      },
+      {
+       "n": 21,
+       "full": "Olivier Boscagli",
+       "name": "O. Boscagli",
+       "pos": "Defender",
+       "posCode": "D"
+      },
+      {
+       "n": 30,
+       "full": "Michael Svoboda",
+       "name": "M. Svoboda",
+       "pos": "Defender",
+       "posCode": "D"
+      },
+      {
+       "n": 44,
+       "full": "Luka Vuskovic",
+       "name": "L. Vuskovic",
+       "pos": "Defender",
+       "posCode": "D"
+      },
+      {
+       "n": 24,
+       "full": "Ferdi Kadıoğlu",
+       "name": "F. Kadıoğlu",
+       "pos": "Defender",
+       "posCode": "D"
+      },
+      {
+       "n": 13,
+       "full": "Pascal Groß",
+       "name": "P. Groß",
+       "pos": "Defensive Midfielder",
+       "posCode": "M"
+      },
+      {
+       "n": 14,
+       "full": "José María Andrés Baixauli",
+       "name": "J. Andrés Baixauli",
+       "pos": "Defensive Midfielder",
+       "posCode": "M"
+      },
+      {
+       "n": 15,
+       "full": "Ibrahim Osman",
+       "name": "I. Osman",
+       "pos": "Attacking Midfielder",
+       "posCode": "M"
+      },
+      {
+       "n": 8,
+       "full": "Jack Hinshelwood",
+       "name": "J. Hinshelwood",
+       "pos": "Attacking Midfielder",
+       "posCode": "M"
+      },
+      {
+       "n": 26,
+       "full": "Yasin Ayari",
+       "name": "Y. Ayari",
+       "pos": "Attacking Midfielder",
+       "posCode": "M"
+      },
+      {
+       "n": 10,
+       "full": "Georginio Rutter",
+       "name": "G. Rutter",
+       "pos": "Striker",
+       "posCode": "A"
+      }
+     ]
+    },
+    {
+     "opponent": false,
+     "players": [
+      {
+       "n": 1,
+       "full": "Lukáš Hradecký",
+       "name": "L. Hradecký",
+       "pos": "Gardien",
+       "posCode": "G"
+      },
+      {
+       "n": 13,
+       "full": "Christian MAWISSA",
+       "name": "C. MAWISSA",
+       "pos": "Défenseur",
+       "posCode": "D"
+      },
+      {
+       "n": 15,
+       "full": "Eric DIER",
+       "name": "E. DIER",
+       "pos": "Défenseur",
+       "posCode": "D"
+      },
+      {
+       "n": 4,
+       "full": "Jordan TEZE",
+       "name": "J. TEZE",
+       "pos": "Défenseur",
+       "posCode": "D"
+      },
+      {
+       "n": 20,
+       "full": "Flávio Nazinho",
+       "name": "F. Nazinho",
+       "pos": "Défenseur",
+       "posCode": "D"
+      },
+      {
+       "n": 6,
+       "full": "Denis ZAKARIA",
+       "name": "D. ZAKARIA",
+       "pos": "Milieu",
+       "posCode": "M"
+      },
+      {
+       "n": 8,
+       "full": "Lamine CAMARA",
+       "name": "L. CAMARA",
+       "pos": "Milieu",
+       "posCode": "M"
+      },
+      {
+       "n": 2,
+       "full": ". Vanderson",
+       "name": "Vanderson",
+       "pos": "Défenseur",
+       "posCode": "D"
+      },
+      {
+       "n": 11,
+       "full": "Matthis Abline",
+       "name": "M. Abline",
+       "pos": "Attaquant",
+       "posCode": "A"
+      },
+      {
+       "n": 46,
+       "full": "Anis SOUBEIR",
+       "name": "A. SOUBEIR",
+       "pos": "Milieu",
+       "posCode": "M"
+      },
+      {
+       "n": 9,
+       "full": "Folarin BALOGUN",
+       "name": "F. BALOGUN",
+       "pos": "Attaquant",
+       "posCode": "A"
+      }
+     ]
+    }
+   ],
+   "events": [
+    {
+     "min": "6",
+     "type": "goal",
+     "text": "But de Ibrahim Osman",
+     "opponent": true
+    },
+    {
+     "min": "53",
+     "type": "sub",
+     "text": "Remplacement de Anis Soubeir par Takumi Minamino",
+     "opponent": false
+    },
+    {
+     "min": "54",
+     "type": "goal",
+     "text": "But de Yasin Ayari",
+     "opponent": true
+    }
+   ]
+  },
+  {
    "id": "as-monaco-angers-sco",
    "url": "https://www.asmonaco.com/fr/pros/calendrier/as-monaco-angers-sco",
    "title": "AS MONACO / ANGERS SCO - Ligue 1 McDonald's - Journée 13 - 05/12/2026",
@@ -13439,6 +13650,27 @@
  "fixtures": [],
  "resultsCards": [
   {
+   "href": "/fr/pros/calendrier/brighton-hove-albion-fc-as-monaco",
+   "tokens": [
+    "class=\"matchPresCard\"",
+    "data-competition=\"CL\"",
+    "data-away=\"false\"",
+    "data-passed=\"true\"",
+    "data-theme=\"light\"",
+    ">",
+    "jeu. 10 décembre 2026",
+    "UEFA Conference League - Journée 5",
+    "American Express Stadium",
+    "20:00",
+    "Brighton & Hove Albion FC",
+    "2",
+    "AS MONACO",
+    "0",
+    "Live match",
+    "<div"
+   ]
+  },
+  {
    "href": "/fr/pros/calendrier/as-monaco-angers-sco",
    "tokens": [
     "class=\"matchPresCard\"",
@@ -13984,33 +14216,6 @@
  ],
  "fixturesCards": [
   {
-   "href": "/fr/pros/calendrier/brighton-hove-albion-fc-as-monaco",
-   "tokens": [
-    "class=\"matchPresCard\"",
-    "data-competition=\"CL\"",
-    "data-away=\"false\"",
-    "data-passed=\"false\"",
-    "data-theme=\"light\"",
-    ">",
-    "jeu. 10 décembre 2026",
-    "UEFA Conference League - Journée 5",
-    "American Express Stadium",
-    "01",
-    "J",
-    "00",
-    "H",
-    "35",
-    "Min",
-    "21:00",
-    "Brighton & Hove Albion FC",
-    "...",
-    "AS MONACO",
-    "...",
-    "Avant-match",
-    "<div"
-   ]
-  },
-  {
    "href": "/fr/pros/calendrier/stade-rennais-fc-as-monaco",
    "tokens": [
     "class=\"matchPresCard\"",
@@ -14022,6 +14227,12 @@
     "dim. 13 décembre 2026",
     "Ligue 1 McDonald's - Journée 14",
     "Roazhon Park",
+    "02",
+    "J",
+    "18",
+    "H",
+    "55",
+    "Min",
     "17:15",
     "STADE RENNAIS FC",
     "...",
