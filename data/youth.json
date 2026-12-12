@@ -2,8 +2,17 @@
  "u19": {
   "label": "U19",
   "url": "https://www.asmonaco.com/fr/academy/u19/resultats",
-  "competition": "Championnat National U19 - Journée 14",
+  "competition": "Coupe Gambardella - 1er Tour Fédéral",
   "results": [
+   {
+    "date": "2026-12-12",
+    "comp": "Coupe Gambardella - 1er Tour Fédéral",
+    "time": "14:30",
+    "home": "FC Borgo U19",
+    "hg": 0,
+    "away": "AS Monaco U19",
+    "ag": 1
+   },
    {
     "date": "2026-12-05",
     "comp": "Championnat National U19 - Journée 14",
@@ -196,13 +205,6 @@
    }
   ],
   "fixtures": [
-   {
-    "date": "2026-12-12",
-    "comp": "Coupe Gambardella - 1er Tour Fédéral",
-    "time": "14:30",
-    "home": "FC Borgo U19",
-    "away": "AS Monaco U19"
-   },
    {
     "date": "2026-12-17",
     "comp": "Championnat National U19 - Journée 15",
