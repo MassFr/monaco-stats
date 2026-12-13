@@ -1,6 +1,6 @@
 {
  "source": "asmonaco.com",
- "fetchedAt": "2026-12-12T20:57:05Z",
+ "fetchedAt": "2026-12-13T20:12:52Z",
  "squads": {
   "pro": [
    "lukas-hradecky",
@@ -7865,6 +7865,339 @@
  ],
  "matches": [
   {
+   "id": "stade-rennais-fc-as-monaco",
+   "url": "https://www.asmonaco.com/fr/pros/calendrier/stade-rennais-fc-as-monaco",
+   "title": "STADE RENNAIS FC / AS MONACO - Ligue 1 McDonald's - Journée 14 - 13/12/2026",
+   "home": "STADE RENNAIS FC",
+   "away": "AS MONACO",
+   "competition": "Ligue 1 McDonald's",
+   "round": "Journée 14",
+   "date": "2026-12-13",
+   "homeGoals": 4,
+   "awayGoals": 2,
+   "venue": "Roazhon Park",
+   "homeScorers": [
+    {
+     "min": "25",
+     "name": "Eliezer Mayenda"
+    },
+    {
+     "min": "48",
+     "name": "E. Lepaul"
+    },
+    {
+     "min": "73",
+     "name": "A. Nordin"
+    },
+    {
+     "min": "78",
+     "name": "B. Dia"
+    }
+   ],
+   "awayScorers": [
+    {
+     "min": "29",
+     "name": "F. Balogun"
+    },
+    {
+     "min": "67",
+     "name": "F. Balogun"
+    }
+   ],
+   "teamStats": {
+    "Possession": [
+     56.8,
+     43.2
+    ],
+    "Tirs": [
+     30,
+     8
+    ],
+    "Tirs cadrés": [
+     11,
+     5
+    ],
+    "Corners": [
+     14,
+     3
+    ],
+    "Arrêts": [
+     3,
+     7
+    ],
+    "Fautes": [
+     12,
+     13
+    ],
+    "Cartons jaunes": [
+     2,
+     2
+    ],
+    "Cartons rouges": [
+     0,
+     0
+    ]
+   },
+   "lineups": [
+    {
+     "opponent": true,
+     "players": [
+      {
+       "n": 60,
+       "full": "Kilian Belazzoug",
+       "name": "K. Belazzoug",
+       "pos": "Gardien",
+       "posCode": "G"
+      },
+      {
+       "n": 18,
+       "full": "Aboubakar Nagida",
+       "name": "A. Nagida",
+       "pos": "Defender",
+       "posCode": "D"
+      },
+      {
+       "n": 5,
+       "full": "Gonçalo Calisto de Oliveira",
+       "name": "G. Calisto de Oliveira",
+       "pos": "Defender",
+       "posCode": "D"
+      },
+      {
+       "n": 24,
+       "full": "Anthony Rouault",
+       "name": "A. Rouault",
+       "pos": "Defender",
+       "posCode": "D"
+      },
+      {
+       "n": 95,
+       "full": "Przemyslaw Frankowski",
+       "name": "P. Frankowski",
+       "pos": "Defender",
+       "posCode": "D"
+      },
+      {
+       "n": 28,
+       "full": "Adrien Thomasson",
+       "name": "A. Thomasson",
+       "pos": "Midfielder",
+       "posCode": "M"
+      },
+      {
+       "n": 21,
+       "full": "Valentin Rongier",
+       "name": "V. Rongier",
+       "pos": "Midfielder",
+       "posCode": "M"
+      },
+      {
+       "n": 17,
+       "full": "Sebastian Szymanski",
+       "name": "S. Szymanski",
+       "pos": "Midfielder",
+       "posCode": "M"
+      },
+      {
+       "n": 22,
+       "full": "Boulaye Dia",
+       "name": "B. Dia",
+       "pos": "Striker",
+       "posCode": "A"
+      },
+      {
+       "n": 9,
+       "full": "Estéban Lepaul",
+       "name": "E. Lepaul",
+       "pos": "Striker",
+       "posCode": "A"
+      },
+      {
+       "n": 12,
+       "full": "Eliezer Mayenda",
+       "name": "E. Mayenda",
+       "pos": "Striker",
+       "posCode": "A"
+      }
+     ]
+    },
+    {
+     "opponent": false,
+     "players": [
+      {
+       "n": 1,
+       "full": "Lukáš Hradecký",
+       "name": "L. Hradecký",
+       "pos": "Gardien",
+       "posCode": "G"
+      },
+      {
+       "n": 13,
+       "full": "Christian MAWISSA",
+       "name": "C. MAWISSA",
+       "pos": "Défenseur",
+       "posCode": "D"
+      },
+      {
+       "n": 15,
+       "full": "Eric DIER",
+       "name": "E. DIER",
+       "pos": "Défenseur",
+       "posCode": "D"
+      },
+      {
+       "n": 72,
+       "full": "Sadibou Sané",
+       "name": "S. Sané",
+       "pos": "Défenseur",
+       "posCode": "D"
+      },
+      {
+       "n": 4,
+       "full": "Jordan TEZE",
+       "name": "J. TEZE",
+       "pos": "Défenseur",
+       "posCode": "D"
+      },
+      {
+       "n": 37,
+       "full": "Edan DIOP",
+       "name": "E. DIOP",
+       "pos": "Milieu",
+       "posCode": "M"
+      },
+      {
+       "n": 6,
+       "full": "Denis ZAKARIA",
+       "name": "D. ZAKARIA",
+       "pos": "Milieu",
+       "posCode": "M"
+      },
+      {
+       "n": 8,
+       "full": "Lamine CAMARA",
+       "name": "L. CAMARA",
+       "pos": "Milieu",
+       "posCode": "M"
+      },
+      {
+       "n": 18,
+       "full": "Takumi MINAMINO",
+       "name": "T. MINAMINO",
+       "pos": "Milieu",
+       "posCode": "M"
+      },
+      {
+       "n": 11,
+       "full": "Matthis Abline",
+       "name": "M. Abline",
+       "pos": "Attaquant",
+       "posCode": "A"
+      },
+      {
+       "n": 9,
+       "full": "Folarin BALOGUN",
+       "name": "F. BALOGUN",
+       "pos": "Attaquant",
+       "posCode": "A"
+      }
+     ]
+    }
+   ],
+   "events": [
+    {
+     "min": "25",
+     "type": "goal",
+     "text": "But de Eliezer Mayenda",
+     "opponent": true
+    },
+    {
+     "min": "29",
+     "type": "goal",
+     "text": "But de Folarin Balogun",
+     "opponent": false
+    },
+    {
+     "min": "45+3",
+     "type": "goal",
+     "text": "But de Estéban Lepaul",
+     "opponent": true
+    },
+    {
+     "min": "56",
+     "type": "sub",
+     "text": "Remplacement de Christian Mawissa et Lamine Camara par Flavío Nazinho et Stanis Idumbo",
+     "opponent": false
+    },
+    {
+     "min": "58",
+     "type": "yellow",
+     "text": "Carton jaune pour Eliezer Mayenda",
+     "opponent": true
+    },
+    {
+     "min": "66",
+     "type": "yellow",
+     "text": "Carton jaune pour Adrien Thomasson",
+     "opponent": true
+    },
+    {
+     "min": "67",
+     "type": "goal",
+     "text": "But de Folarin Balogun",
+     "opponent": false
+    },
+    {
+     "min": "73",
+     "type": "goal",
+     "text": "But de Arnaud Nordin",
+     "opponent": true
+    },
+    {
+     "min": "76",
+     "type": "sub",
+     "text": "Remplacement de Matthis Abline et Takumi Minamino par Ansu Fati et Mamadou Coulibaly",
+     "opponent": false
+    },
+    {
+     "min": "78",
+     "type": "goal",
+     "text": "But de Boulaye Dia",
+     "opponent": true
+    },
+    {
+     "min": "80",
+     "type": "sub",
+     "text": "Remplacement de Boulaye Dia par Elias Legendre",
+     "opponent": true
+    },
+    {
+     "min": "80",
+     "type": "yellow",
+     "text": "Carton jaune pour Sadibou Sané",
+     "opponent": false
+    },
+    {
+     "min": "84",
+     "type": "sub",
+     "text": "Remplacement de Denis Zakaria par Ilies Belmokhtar",
+     "opponent": false
+    },
+    {
+     "min": "88",
+     "type": "sub",
+     "text": "Remplacement de Adrien Thomasson et Estéban Lepaul par Djaoui Cissé et Issa Soumaré",
+     "opponent": true
+    },
+    {
+     "min": "90+1",
+     "type": "yellow",
+     "text": "Carton jaune pour Edan Diop",
+     "opponent": false
+    }
+   ]
+  },
+  {
    "id": "brighton-hove-albion-fc-as-monaco",
    "url": "https://www.asmonaco.com/fr/pros/calendrier/brighton-hove-albion-fc-as-monaco",
    "title": "Brighton & Hove Albion FC / AS MONACO - UEFA Conference League - Journée 5 - 10/12/2026",
@@ -13729,6 +14062,27 @@
  "fixtures": [],
  "resultsCards": [
   {
+   "href": "/fr/pros/calendrier/stade-rennais-fc-as-monaco",
+   "tokens": [
+    "class=\"matchPresCard\"",
+    "data-competition=\"L1\"",
+    "data-away=\"false\"",
+    "data-passed=\"true\"",
+    "data-theme=\"light\"",
+    ">",
+    "dim. 13 décembre 2026",
+    "Ligue 1 McDonald's - Journée 14",
+    "Roazhon Park",
+    "17:15",
+    "STADE RENNAIS FC",
+    "4",
+    "AS MONACO",
+    "2",
+    "Après-match",
+    "<div"
+   ]
+  },
+  {
    "href": "/fr/pros/calendrier/brighton-hove-albion-fc-as-monaco",
    "tokens": [
     "class=\"matchPresCard\"",
@@ -14294,31 +14648,6 @@
   }
  ],
  "fixturesCards": [
-  {
-   "href": "/fr/pros/calendrier/stade-rennais-fc-as-monaco",
-   "tokens": [
-    "class=\"matchPresCard\"",
-    "data-competition=\"L1\"",
-    "data-away=\"false\"",
-    "data-passed=\"false\"",
-    "data-theme=\"light\"",
-    ">",
-    "dim. 13 décembre 2026",
-    "Ligue 1 McDonald's - Journée 14",
-    "Roazhon Park",
-    "19",
-    "H",
-    "10",
-    "Min",
-    "17:15",
-    "STADE RENNAIS FC",
-    "...",
-    "AS MONACO",
-    "...",
-    "Avant-match",
-    "<div"
-   ]
-  },
   {
    "href": null,
    "tokens": [
@@ -14946,64 +15275,74 @@
   "5",
   "Monaco",
   "23",
-  "13",
+  "14",
   "6",
   "5",
-  "2",
-  "19",
-  "14",
-  "+5",
+  "3",
+  "21",
+  "18",
+  "+3",
   "6",
+  "Rennes",
+  "23",
+  "14",
+  "7",
+  "2",
+  "5",
+  "32",
+  "30",
+  "+2",
+  "7",
   "Lille",
   "22",
-  "13",
+  "14",
   "6",
   "4",
-  "3",
+  "4",
   "16",
+  "13",
+  "+3",
+  "8",
+  "Lorient",
+  "22",
+  "14",
+  "6",
+  "4",
+  "4",
+  "14",
   "11",
-  "+5",
-  "7",
+  "+3",
+  "9",
   "Brest",
   "21",
-  "13",
+  "14",
   "6",
   "3",
-  "4",
+  "5",
   "23",
-  "16",
-  "+7",
-  "8",
+  "17",
+  "+6",
+  "10",
+  "Lens",
+  "20",
+  "14",
+  "6",
+  "2",
+  "6",
+  "25",
+  "20",
+  "+5",
+  "11",
   "Nice",
   "20",
-  "13",
+  "14",
   "6",
   "2",
-  "5",
-  "21",
-  "17",
-  "+4",
-  "9",
-  "Rennes",
-  "20",
-  "13",
   "6",
-  "2",
-  "5",
-  "28",
-  "28",
-  "0",
-  "10",
-  "Lorient",
+  "22",
   "19",
-  "13",
-  "5",
-  "4",
-  "4",
+  "+3",
   "12",
-  "11",
-  "+1",
-  "11",
   "Toulouse",
   "18",
   "14",
@@ -15013,37 +15352,37 @@
   "20",
   "20",
   "0",
-  "12",
-  "Lens",
-  "17",
-  "13",
-  "5",
-  "2",
-  "6",
-  "23",
-  "19",
-  "+4",
   "13",
   "Le Mans",
   "15",
-  "13",
+  "14",
   "3",
   "6",
-  "4",
+  "5",
   "17",
-  "22",
-  "-5",
+  "24",
+  "-7",
   "14",
+  "Troyes",
+  "14",
+  "14",
+  "4",
+  "2",
+  "8",
+  "13",
+  "24",
+  "-11",
+  "15",
   "Strasbourg",
   "13",
-  "13",
+  "14",
   "4",
   "1",
-  "8",
+  "9",
   "21",
-  "26",
-  "-5",
-  "15",
+  "27",
+  "-6",
+  "16",
   "Auxerre",
   "13",
   "14",
@@ -15053,36 +15392,26 @@
   "16",
   "29",
   "-13",
-  "16",
-  "Troyes",
-  "11",
-  "13",
-  "3",
-  "2",
-  "8",
-  "12",
-  "24",
-  "-12",
   "17",
   "Angers",
-  "8",
-  "13",
-  "2",
+  "11",
+  "14",
+  "3",
   "2",
   "9",
-  "12",
+  "13",
   "30",
-  "-18",
+  "-17",
   "18",
   "Le Havre",
-  "5",
-  "13",
-  "1",
+  "8",
+  "14",
+  "2",
   "2",
   "10",
-  "12",
+  "14",
   "28",
-  "-16",
+  "-14",
   "Ligue des Champions",
   "Tour préliminaire Ligue des champions",
   "Ligue Europa",
