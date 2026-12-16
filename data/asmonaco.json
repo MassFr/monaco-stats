@@ -1,6 +1,6 @@
 {
  "source": "asmonaco.com",
- "fetchedAt": "2026-12-14T23:08:57Z",
+ "fetchedAt": "2026-12-16T01:26:58Z",
  "squads": {
   "pro": [
    "lukas-hradecky",
@@ -14649,7 +14649,7 @@
  ],
  "fixturesCards": [
   {
-   "href": null,
+   "href": "/fr/pros/calendrier/as-monaco-lincoln-red-imps-fc",
    "tokens": [
     "class=\"matchPresCard\"",
     "data-competition=\"CL\"",
@@ -14660,11 +14660,11 @@
     "jeu. 17 décembre 2026",
     "UEFA Conference League - Journée 6",
     "Stade Louis-II",
-    "02",
+    "01",
     "J",
-    "20",
+    "18",
     "H",
-    "43",
+    "24",
     "Min",
     "21:00",
     "AS MONACO",
@@ -14672,6 +14672,7 @@
     "Lincoln Red Imps FC",
     "...",
     "Billetterie",
+    "Avant-match",
     "<div"
    ]
   },
