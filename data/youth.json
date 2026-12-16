@@ -954,8 +954,18 @@
  "elite": {
   "label": "Groupe élite",
   "url": "https://www.asmonaco.com/fr/academy/groupe-elite/resultats",
-  "competition": "Premier League International Cup - Journée 3",
+  "competition": "Challenge Espoirs",
   "results": [
+   {
+    "date": "2026-12-16",
+    "comp": "Challenge Espoirs",
+    "venue": "Centre de Performance AS Monaco",
+    "time": "11:00",
+    "home": "AS MONACO",
+    "hg": 0,
+    "away": "PARIS FC",
+    "ag": 1
+   },
    {
     "date": "2026-12-09",
     "comp": "Amical",
@@ -1149,14 +1159,6 @@
    }
   ],
   "fixtures": [
-   {
-    "date": "2026-12-16",
-    "comp": "Challenge Espoirs",
-    "venue": "Centre de Performance AS Monaco",
-    "time": "11:00",
-    "home": "AS MONACO",
-    "away": "PARIS FC"
-   },
    {
     "date": "2027-01-12",
     "comp": "Amical",

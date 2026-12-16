@@ -1,6 +1,6 @@
 {
  "source": "asmonaco.com",
- "fetchedAt": "2026-12-16T01:26:58Z",
+ "fetchedAt": "2026-12-16T16:13:58Z",
  "squads": {
   "pro": [
    "lukas-hradecky",
@@ -4565,7 +4565,7 @@
       "Tacles": 22,
       "Interceptions": 8,
       "Dégagements": 12,
-      "Tirs bloqués": 3,
+      "Tirs bloqués": 2,
       "Ballons récupérés": 41,
       "Duels aériens gagnés": 7,
       "Passes réussies %": 87,
@@ -4574,9 +4574,9 @@
       "Passes clés": 5,
       "Centres totaux": 8,
       "Touches de balle": 558,
-      "Tirs cadrés %": 80,
-      "Tirs cadrés": 8,
-      "Tirs totaux": 10,
+      "Tirs cadrés %": 82,
+      "Tirs cadrés": 9,
+      "Tirs totaux": 11,
       "Buts sur penalty": 0
      },
      "UECL": {
@@ -4592,7 +4592,7 @@
       "Tacles": 11,
       "Interceptions": 7,
       "Dégagements": 5,
-      "Tirs bloqués": 3,
+      "Tirs bloqués": 2,
       "Ballons récupérés": 19,
       "Duels aériens gagnés": 4,
       "Passes réussies %": 89,
@@ -4602,8 +4602,8 @@
       "Centres totaux": 1,
       "Touches de balle": 275,
       "Tirs cadrés %": 100,
-      "Tirs cadrés": 4,
-      "Tirs totaux": 4,
+      "Tirs cadrés": 5,
+      "Tirs totaux": 5,
       "Buts sur penalty": 0
      },
      "L1": {
@@ -14662,9 +14662,9 @@
     "Stade Louis-II",
     "01",
     "J",
-    "18",
+    "03",
     "H",
-    "24",
+    "36",
     "Min",
     "21:00",
     "AS MONACO",
