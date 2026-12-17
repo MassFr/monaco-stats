@@ -1,6 +1,6 @@
 {
  "source": "asmonaco.com",
- "fetchedAt": "2026-12-16T16:13:58Z",
+ "fetchedAt": "2026-12-17T11:51:26Z",
  "squads": {
   "pro": [
    "lukas-hradecky",
@@ -14660,11 +14660,9 @@
     "jeu. 17 décembre 2026",
     "UEFA Conference League - Journée 6",
     "Stade Louis-II",
-    "01",
-    "J",
-    "03",
+    "07",
     "H",
-    "36",
+    "59",
     "Min",
     "21:00",
     "AS MONACO",
@@ -14677,7 +14675,7 @@
    ]
   },
   {
-   "href": null,
+   "href": "/fr/pros/calendrier/riviera-fc-as-monaco",
    "tokens": [
     "class=\"matchPresCard\"",
     "data-competition=\"CDF\"",
@@ -14693,6 +14691,7 @@
     "...",
     "AS MONACO",
     "...",
+    "Avant-match",
     "janvier 2027",
     "<div"
    ]
