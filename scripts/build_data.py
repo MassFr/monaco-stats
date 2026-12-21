@@ -168,7 +168,7 @@ def main():
             if e["type"] == "sub":
                 mm = re.match(r"Remplacement de (.+) par (.+)", e["text"])
                 if not mm: continue
-                outs = re.split(r",| et ", mm.group(1)); ins = re.split(r",| et ", mm.group(2))
+                outs = re.split(r",| et |&", mm.group(1)); ins = re.split(r",| et |&", mm.group(2))
                 for o in outs:
                     p = find(o.strip())
                     if p and p["id"] in part: part[p["id"]]["out"] = mn
@@ -183,6 +183,15 @@ def main():
             p = find(s["name"])
             s["id"] = p["id"] if p else None
             if p and p["id"] in part: part[p["id"]]["goals"] += 1
+        # le fil du match du club oublie parfois un but : on l'ajoute depuis la liste des buteurs
+        if m["events"]:
+            for pid in {s["id"] for s in m["scorers"] if s.get("id")}:
+                full = next(p["name"] for p in players if p["id"] == pid)
+                listed = [s for s in m["scorers"] if s.get("id") == pid]
+                in_feed = sum(1 for e in m["events"] if e["type"] == "goal" and not e["opponent"] and find(re.sub(r"^But de ", "", e["text"])) and find(re.sub(r"^But de ", "", e["text"]))["id"] == pid)
+                for s in listed[in_feed:]:
+                    m["events"].append({"min": s["min"], "type": "goal", "text": f"But de {full}", "opponent": False})
+            m["events"].sort(key=lambda e: (int(e["min"].split("+")[0]), int(e["min"].split("+")[1]) if "+" in e["min"] else 0))
         for e in m["events"]:
             e["id"] = None
             if not e["opponent"]:
