@@ -8,7 +8,7 @@ button,select,input{font:inherit;color:inherit}
 .top{position:sticky;top:0;z-index:20;height:60px;background:var(--red);border-bottom:4px solid #fff;display:flex;align-items:center;padding:0 24px;gap:28px}
 [data-theme=dark] .top{border-bottom-color:var(--red-d)}
 .logo{color:#fff;font-weight:800;font-size:18px;letter-spacing:-.3px;display:flex;align-items:center;gap:10px;white-space:nowrap}
-.logo i{width:26px;height:26px;border-radius:6px;background:linear-gradient(180deg,#fff 50%,var(--red) 50%);border:2px solid #fff}
+.logo i{width:28px;height:28px;border-radius:7px;background:url(../img/favicon.svg) center/cover;box-shadow:0 0 0 2px #fff;flex:none}
 .nav{display:flex;gap:22px;font-size:14px;font-weight:500;overflow-x:auto;scrollbar-width:none}
 .nav a{color:rgba(255,255,255,.78);padding:19px 0 17px;border-bottom:3px solid transparent;white-space:nowrap}
 .nav a:hover{color:#fff}.nav a.on{color:#fff;font-weight:700;border-bottom-color:#fff}
