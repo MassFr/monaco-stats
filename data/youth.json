@@ -218,7 +218,7 @@
    {
     "date": "2027-01-17",
     "comp": "Championnat National U19 - Journée 16",
-    "venue": "Stade du Prince Héréditaire Jacques",
+    "venue": "Centre de Performance AS Monaco",
     "time": "14:30",
     "home": "AS Monaco U19",
     "away": "Gazélec Ajaccio U19"
@@ -500,7 +500,9 @@
     "venue": "Stade du Prince Héréditaire Jacques",
     "time": "14:30",
     "home": "AS Monaco U17",
-    "away": "SC Aubagne Air Bel U17"
+    "hg": 0,
+    "away": "SC Aubagne Air Bel U17",
+    "ag": 1
    },
    {
     "date": "2026-12-05",
@@ -903,26 +905,26 @@
     "rank": 11,
     "team": "Monaco U17",
     "pts": 18,
-    "j": 14,
+    "j": 15,
     "v": 5,
     "n": 3,
-    "d": 6,
+    "d": 7,
     "bp": 25,
-    "bc": 21,
-    "diff": 4,
+    "bc": 22,
+    "diff": 3,
     "monaco": true
    },
    {
     "rank": 12,
     "team": "Aubagne Air Bel U17",
-    "pts": 14,
-    "j": 14,
-    "v": 4,
+    "pts": 17,
+    "j": 15,
+    "v": 5,
     "n": 2,
     "d": 8,
-    "bp": 15,
+    "bp": 16,
     "bc": 22,
-    "diff": -7,
+    "diff": -6,
     "monaco": false
    },
    {
