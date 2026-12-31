@@ -1,6 +1,6 @@
 {
  "source": "asmonaco.com",
- "fetchedAt": "2026-12-30T13:01:40Z",
+ "fetchedAt": "2026-12-31T13:22:33Z",
  "squads": {
   "pro": [
    "lukas-hradecky",
@@ -15642,7 +15642,7 @@
  ],
  "fixturesCards": [
   {
-   "href": null,
+   "href": "/fr/pros/calendrier/as-monaco-ogc-nice-2026-2027-j15",
    "tokens": [
     "class=\"matchPresCard\"",
     "data-competition=\"L1\"",
@@ -15653,6 +15653,12 @@
     "sam. 02 janvier 2027",
     "Ligue 1 McDonald's - Journée 15",
     "Stade Louis-II",
+    "02",
+    "J",
+    "06",
+    "H",
+    "28",
+    "Min",
     "21:00",
     "AS MONACO",
     "...",
