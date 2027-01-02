@@ -1,6 +1,6 @@
 {
  "source": "asmonaco.com",
- "fetchedAt": "2027-01-01T13:52:23Z",
+ "fetchedAt": "2027-01-02T12:32:22Z",
  "squads": {
   "pro": [
    "lukas-hradecky",
@@ -7249,7 +7249,7 @@
    "posCode": "M",
    "number": null,
    "nationality": "",
-   "age": 15,
+   "age": 16,
    "photo": "https://www.asmonaco.com/media/2026/08/birima_fall_u17.png",
    "homegrown": false,
    "facts": {},
@@ -15653,11 +15653,9 @@
     "sam. 02 janvier 2027",
     "Ligue 1 McDonald's - Journée 15",
     "Stade Louis-II",
-    "01",
-    "J",
-    "05",
+    "07",
     "H",
-    "59",
+    "18",
     "Min",
     "21:00",
     "AS MONACO",
